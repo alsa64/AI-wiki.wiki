@@ -17,7 +17,7 @@ Before you start make sure that your driver is up-to-date if you have an Nvidia 
 3. Make sure that every Option is selected and click on next.
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/3-installer-2.jpg)
 4. Mirror my selections and click on install (Make sure that the install location contains no spaces).
-![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/4-installer-2.jpg)
+![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/4-installer-3.jpg)
 5. You have now successfully installed Python3. Click on Close now.
 6. Press <Windows/Super key> + R. Enter `cmd` and click on `OK`
 ![6-run](https://github.com/alsa64/AI-wiki/raw/master/res/6-run.jpg)
@@ -26,16 +26,19 @@ Before you start make sure that your driver is up-to-date if you have an Nvidia 
     ```bash
     pip install https://download.pytorch.org/whl/cu100/torch-1.0.1-cp37-cp37m-win_amd64.whl
     ```
+    ![cmd-NV](https://github.com/alsa64/AI-wiki/raw/master/res/7-Nvidia.jpg)
     2. If you have an AMD / Intel graphic card enter the following command in the cmd:
     ```bash
     pip install https://download.pytorch.org/whl/cpu/torch-1.0.1-cp37-cp37m-win_amd64.whl
     ```
+    ![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/7-CPU.jpg)
     3. If the command won't work for you, please report it and get a new one in the meantime here [Pytorch Website](https://pytorch.org/get-started/locally/). Select Stable, Windows, Pip, your Python version and your cuda version (should be the newest) or None for AMD / Intel users.
 8. Press Enter.
 9. Now we install the other requirements for running and training ESRGAN and SFTGAN. Enter:
 ```bash
 pip install numpy opencv-python lmdb tensorboardX
 ```
+![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/8-pip.jpg)
 10. Choose a folder where you want to install ESRGAN. Because of the maximum path length limitation in windows, I recommend something as short as possible like: `C:\ctp\esrgan\`
     1. Create a folder called `ctp` (That will come in handy if you want to install Deorders scripts later)
     2. In the `ctp` folder create a folder called `esrgan`
@@ -44,7 +47,9 @@ pip install numpy opencv-python lmdb tensorboardX
     1. Go to [the ESRGAN GitHub Repo](https://github.com/xinntao/ESRGAN)
     2. Click on `Clone or Download`
     3. Click on `Download ZIP`
+![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/10-github.jpg)
 12. Extract the contents of the folder into your `C:\ctp\esrgan` folder you created in step 10. It should already be open and look like this:
+![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/11-explorer.jpg)
 13. Now it is time to download and install the default ESRGAN models:
     1. Go to the [ESRGAN Pretrained Models Google Drive](https://drive.google.com/drive/folders/17VYV_SoZZesU6mbxz2dMAIccSSlqLecY)
     2. Download both files.
