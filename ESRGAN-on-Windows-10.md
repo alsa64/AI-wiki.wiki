@@ -13,10 +13,14 @@ Before you start make sure that your driver is up-to-date if you have an Nvidia 
 1. Get the latest 64-bit Python 3 release here: [Python Download](https://www.python.org/downloads/windows/)
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/1-python-link.jpg)
 2. Run the installer and make sure that Add Python 3.X to Path is selected, then click on Customize installation.
+![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/2-installer-1.jpg)
 3. Make sure that every Option is selected and click on next.
+![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/3-installer-2.jpg)
 4. Mirror my selections and click on install (Make sure that the install location contains no spaces).
+![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/4-installer-2.jpg)
 5. You have now successfully installed Python3. Click on Close now.
-6. Press <Windows/Super key> + R. Enter “cmd” and click on “OK”
+6. Press <Windows/Super key> + R. Enter `cmd` and click on `OK`
+![6-run](https://github.com/alsa64/AI-wiki/raw/master/res/6-run.jpg)
 7. We will now install Pytorch:
     1. If you have a Nvidia graphic card enter the following command in the cmd:
     ```bash
