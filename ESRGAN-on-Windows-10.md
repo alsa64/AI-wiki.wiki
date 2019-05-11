@@ -11,6 +11,7 @@ Before you start make sure that your driver is up-to-date if you have an Nvidia 
 ## Installing ESRGAN
 
 1. Get the latest 64-bit Python 3 release here: [Python Download](https://www.python.org/downloads/windows/)
+![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/1-python-link.jpg)
 2. Run the installer and make sure that Add Python 3.X to Path is selected, then click on Customize installation.
 3. Make sure that every Option is selected and click on next.
 4. Mirror my selections and click on install (Make sure that the install location contains no spaces).
