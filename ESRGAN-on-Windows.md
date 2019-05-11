@@ -12,7 +12,7 @@ Before you start make sure that your **driver is up-to-date** if you have an **N
 
 ## Installing ESRGAN
 
-1. Get the latest 64-bit Python 3 release here: [Python Download](https://www.python.org/downloads/windows/)
+1. Get the latest 64-bit Python 3 stable release here: [Python Download](https://www.python.org/downloads/windows/)
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/1-python-link.jpg)
 2. Run the installer and make sure that Add Python 3.X to Path is selected, then click on Customize installation.
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/2-installer-1.jpg)
