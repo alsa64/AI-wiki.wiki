@@ -16,7 +16,9 @@ If you want to **train ESRGAN** head [here](https://github.com/xinntao/BasicSR).
 
 [SFTGAN](https://github.com/xinntao/SFTGAN) is from the same developers as ESRGAN. It works by separating an image into different sections before it upscales. Feel free to try it.
 
-If you want to **train SFTGAN** head [here](https://github.com/xinntao/BasicSR). It also contains code for testing. **Note:** There might be a few things missing for segmentation training.
+If you want to **train SFTGAN** head [here](https://github.com/xinntao/BasicSR). It also contains code for testing. 
+
+**Note:** There might be a few things missing for segmentation training.
 
 
 
