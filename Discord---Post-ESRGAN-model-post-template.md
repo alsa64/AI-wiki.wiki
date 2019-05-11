@@ -1,4 +1,5 @@
-If you want to post a model, please use the following template: 
+If you want to post a model, please use the following template.
+This will tell us the most important information on a glance.
 ```
 @news 
 **Notice:** (Optional) Warnings and other such messages
