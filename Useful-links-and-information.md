@@ -3,6 +3,8 @@
     - They require bash. To use Bash on windows, you can use [git bash](https://git-scm.com/downloads), [msys2](https://www.msys2.org/) or [Cygwin](https://cygwin.com/).
     - **Don’t** use [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) (Windows Subsystem for Linux) if you run ESRGAN on a **Nvidia** GPU since WSL **doesn’t support GPU acceleration**, which makes it unable to run ESRGAN in cuda mode.
 
+- [Honh's crop-upscale-merge](https://github.com/ptrsuder/crop-upscale-merge), is like less powerful version of Deorder's scripts, but it has a GUI and is nice to use. Since it uses .NET it requires Windows. This one might be especially useful for beginners on windows who run into VRAM limitations.
+
 - Linux: 
     - There are a lot of different Linux Distributions, you can choose any of them, if you decide to go that route:
         - **I recommend [Arch Linux](https://www.archlinux.org/)** unlike most other Distributions it allows you to completely customize your installation, but requires a lot of time and patience, there is a nice written guide on it's wiki. The main advantage beside the possible customization is that arch has no *version* it is a rolling release, which means as soon as there is an update you will get it, that includes the linux kernel and drivers, so you might have a better time on arch based distros than on others.
