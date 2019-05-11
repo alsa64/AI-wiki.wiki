@@ -1,12 +1,14 @@
 # ESRGAN on Windows
 
-This tutorial will help you to install ESRGAN on Windows 10, by showing you step by step with images how to do it. (It will probably work just fine on other windows versions, but it was only tested on windows 10)
+This tutorial will help you to install ESRGAN on Windows, by showing you step by step with images how to do it.
 
-No knowledge of Python / coding / Windows is necessary to follow this tutorial. If you have any problems during or after the installation feel free to ask any questions in our [Discord server](https://discord.gg/SxvYsgE) and we will try to help you out. 
+No knowledge of Python or coding is necessary to follow this guide. 
+
+If you have any problems during or after the installation feel free to ask any questions on our [Discord server](https://discord.gg/SxvYsgE) and we will try to help you out. 
 
 Our goal is to open up A.I. upscaling to everyone not just to those who can pay lots of money or are good at coding.
 
-Before you start make sure that your driver is up-to-date if you have an Nvidia GPU.
+Before you start make sure that your driver is up-to-date if you have an Nvidia GPU. If you want to be on the save site, use the [cuda driver](https://developer.nvidia.com/cuda-downloads).
 
 ## Installing ESRGAN
 
