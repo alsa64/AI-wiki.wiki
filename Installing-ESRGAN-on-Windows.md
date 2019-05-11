@@ -1,4 +1,4 @@
-# ESRGAN on Windows
+# Installing ESRGAN on Windows
 
 This tutorial will help you to install ESRGAN on Windows, by showing you step by step with images how to do it.
 
