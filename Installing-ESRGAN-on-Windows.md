@@ -1,6 +1,4 @@
-# Installing ESRGAN on Windows
-
-This tutorial will help you to install ESRGAN on Windows, by showing you step by step with images how to do it.
+This guide will help you to install ESRGAN on Windows, by showing you step by step with images how to do it.
 
 No knowledge of Python or coding is necessary to follow this guide. 
 
