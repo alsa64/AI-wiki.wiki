@@ -1,4 +1,4 @@
-# A.I. Upscaling on Windows 10 by alsa64
+# ESRGAN on Windows
 
 This tutorial will help you to install ESRGAN on Windows 10, by showing you step by step with images how to do it. (It will probably work just fine on other windows versions, but it was only tested on windows 10)
 
@@ -36,9 +36,10 @@ Before you start make sure that your driver is up-to-date if you have an Nvidia 
 8. Press Enter.
 9. Now we install the other requirements for running and training ESRGAN and SFTGAN. Enter:
 ```bash
-pip install numpy opencv-python lmdb tensorboardX
+pip install numpy opencv-python torchvision
 ```
 ![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/8-pip.jpg)
+
 10. Choose a folder where you want to install ESRGAN. Because of the maximum path length limitation in windows, I recommend something as short as possible like: `C:\ctp\esrgan\`
     1. Create a folder called `ctp` (That will come in handy if you want to install Deorders scripts later)
     2. In the `ctp` folder create a folder called `esrgan`
@@ -99,12 +100,12 @@ As an example, for the default model it would be: “python test.py models/RRDB_
 
 ## Useful Links
 - [Deorder's scripts](https://github.com/deorder/ctp-texture-upscaler)
-    - Deorder’s scripts make using ESRGAN a lot more convenient. 
-    - They require bash. To use Bash on windows, you can use msys2 (that is what I use), but git bash or Cygwin might also work.
-    - Don’t use WSL (Windows Subsystem for Linux) if you run ESRGAN on a Nvidia GPU since WSL doesn’t support GPU acceleration, which makes it unable to run ESRGAN in cuda mode.
+    - [Deorder's scripts](https://github.com/deorder/ctp-texture-upscaler) scripts make using ESRGAN a lot more convenient. 
+    - They require bash. To use Bash on windows, you can use [git bash](https://git-scm.com/downloads), [msys2](https://www.msys2.org/) or [Cygwin](https://cygwin.com/).
+    - **Don’t** use [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) (Windows Subsystem for Linux) if you run ESRGAN on a **Nvidia** GPU since WSL **doesn’t support GPU acceleration**, which makes it unable to run ESRGAN in cuda mode.
 
 - Linux: 
     - There are a lot of different Linux Distributions, you can choose any of them, if you decide to go that route:
-        - I recommend [Arch Linux](https://www.archlinux.org/) unlike most other Distributions it allows you to completely customize your installation, but requires a lot of time and patience, there is a nice written guide on it's wiki. The main advantage beside the possible customization is that arch has no *version* it is a rolling release, which means as soon as there is an update you will get it, that includes the linux kernel and drivers, so you might have a better time on arch based distros than on others.
+        - **I recommend [Arch Linux](https://www.archlinux.org/)** unlike most other Distributions it allows you to completely customize your installation, but requires a lot of time and patience, there is a nice written guide on it's wiki. The main advantage beside the possible customization is that arch has no *version* it is a rolling release, which means as soon as there is an update you will get it, that includes the linux kernel and drivers, so you might have a better time on arch based distros than on others.
         - If you don't have time or patience to install it the hard way, [Antergos](https://antergos.com/) or [Manjaro](https://manjaro.org/) are also a good options that are based on arch.
         - Finally, while I don’t like it, many people use [Ubuntu](https://www.ubuntu.com/), many tools where made on that distribution, mainly because so many people use it, but despite that you might have a harder time there, especially with installing the Nvidia driver and cuda.
