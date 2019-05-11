@@ -8,7 +8,7 @@ If you have any problems during or after the installation feel free to ask any q
 
 Our goal is to open up A.I. upscaling to everyone not just to those who can pay lots of money or are good at coding.
 
-Before you start make sure that your driver is up-to-date if you have an Nvidia GPU. If you want to be on the save site, use the [cuda driver](https://developer.nvidia.com/cuda-downloads).
+Before you start make sure that your **driver is up-to-date** if you have an **Nvidia GPU** to make sure it supports the newest cuda version. If you want to be on the save site, use the [cuda driver](https://developer.nvidia.com/cuda-downloads).
 
 ## Installing ESRGAN
 
