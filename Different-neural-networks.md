@@ -6,7 +6,7 @@ There are a lot of different neural networks, in fact there are new ones every d
 
 [ESRGAN](https://github.com/xinntao/ESRGAN) is currently one of the best tools to upscale any texture. There are multiple models beside the default one, if you want to try one of those look in `#esrgan-model-links` on our Discord server. With a custom model it can outperform more or less any other tool out there currently.
 
-If you want to **train ESRGAN** head [here](https://github.com/xinntao/BasicSR) It also contains code for testing.
+If you want to **train ESRGAN** head [here](https://github.com/xinntao/BasicSR). It also contains code for testing.
 
 **Note:** To prepare Datasets for training [Deorder's texture-upscale scripts](https://github.com/deorder/texture-upscaler) are recommended.
 
@@ -16,7 +16,7 @@ If you want to **train ESRGAN** head [here](https://github.com/xinntao/BasicSR) 
 
 [SFTGAN](https://github.com/xinntao/SFTGAN) is from the same developers as ESRGAN. It works by separating an image into different sections before it upscales. Feel free to try it.
 
-If you want to **train SFTGAN** head [here](https://github.com/xinntao/BasicSR) It also contains code for testing. **Note:** There might be a few things missing for segmentation training.
+If you want to **train SFTGAN** head [here](https://github.com/xinntao/BasicSR). It also contains code for testing. **Note:** There might be a few things missing for segmentation training.
 
 
 
