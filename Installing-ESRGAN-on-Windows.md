@@ -2,15 +2,15 @@ This guide will help you to install ESRGAN on Windows, by showing you step by st
 
 No knowledge of Python or coding is necessary to follow this guide. 
 
-If you have any problems during or after the installation feel free to ask any questions on our [Discord server](https://discord.gg/SxvYsgE) and we will try to help you out. 
+If you have any problems during or after the installation, feel free to ask any questions on our [Discord server](https://discord.gg/SxvYsgE) and we will try to help you out. 
 
-Our goal is to open up A.I. upscaling to everyone not just to those who can pay lots of money or are good at coding.
+Our goal is to open up A.I. upscaling to everyone, not just to those who can pay lots of money or are good at coding.
 
-Before you start make sure that your **driver is up-to-date** if you have an **Nvidia GPU** to make sure it supports the newest cuda version. If you want to be on the save site, use the [cuda driver](https://developer.nvidia.com/cuda-downloads).
+Before you start, make sure that your **driver is up-to-date** if you have an **Nvidia GPU**, to make sure it supports the newest cuda version. If you want to be on the save site, use the [cuda driver](https://developer.nvidia.com/cuda-downloads).
 
 ## Installing ESRGAN
 
-1. Get the latest 64-bit Python 3 stable release here: [Python Download](https://www.python.org/downloads/windows/)
+1. Get the latest stable 64-bit Python 3 release here: [Python Download](https://www.python.org/downloads/windows/)
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/1-python-link.jpg)
 2. Run the installer and make sure that `Add Python 3.*x* to Path` and `Install launcher for all users (recommended)` is selected, then click on Customize installation.
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/2-installer-1.jpg)
@@ -18,18 +18,18 @@ Before you start make sure that your **driver is up-to-date** if you have an **N
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/3-installer-2.jpg)
 4. Mirror my selections and click on install (Make sure that the install location contains no spaces).
 ![1-python-link](https://github.com/alsa64/AI-wiki/raw/master/res/4-installer-3.jpg)
-5. You have now successfully installed Python3. Click on Close now.
+5. You have now successfully installed Python 3. Click on Close now.
 6. Press <Windows/Super key> + R. Enter `cmd` and click on `OK`
 ![6-run](https://github.com/alsa64/AI-wiki/raw/master/res/6-run.jpg)
 7. We will now install Pytorch:
     1. If you have a Nvidia graphic card enter the following command in the cmd:
     ```bash
-    pip install https://download.pytorch.org/whl/cu100/torch-1.0.1-cp37-cp37m-win_amd64.whl
+    pip install https://download.pytorch.org/whl/cu100/torch-1.1.0-cp37-cp37m-win_amd64.whl
     ```
     ![cmd-NV](https://github.com/alsa64/AI-wiki/raw/master/res/7-Nvidia.jpg)
     2. If you have an AMD / Intel graphic card enter the following command in the cmd:
     ```bash
-    pip install https://download.pytorch.org/whl/cpu/torch-1.0.1-cp37-cp37m-win_amd64.whl
+    pip install https://download.pytorch.org/whl/cpu/torch-1.1.0-cp37-cp37m-win_amd64.whl
     ```
     ![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/7-CPU.jpg)
     3. If the command won't work for you, please report it and get a new one in the meantime here [Pytorch Website](https://pytorch.org/get-started/locally/). Select Stable, Windows, Pip, your Python version and your cuda version (should be the newest) or None for AMD / Intel users.
