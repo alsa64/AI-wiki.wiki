@@ -8,7 +8,8 @@
 
 **Description:** / comming soon ? /
 
-[LyonHrt:] > "I think it just has the right balance, a bit of paper grain some realism and bold colours it’s the closest your going to get to all purpose"
+[LyonHrt:] 
+> "I think it just has the right balance, a bit of paper grain some realism and bold colours it’s the closest your going to get to all purpose"
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
