@@ -10,6 +10,12 @@
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
+|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4|Manga|125,000|8|128|?|3393|Falcon Fanart|RRDB_PSNR_x4|
+
+**Description:** Model using the fan artist falcoon dataset, similar to manga109 removes checkerboard/dithering has oil colour based shading with sharp lines.
+
+|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
+|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4|Star Wars|275,000|8|192|87|19,814|?|None|
 
 **Description:** To bring balance to the force...also to upscale character textures for starwars games, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good uspcale for face textures for general purpose as well as basic starwars textures.
