@@ -52,6 +52,12 @@
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
+|[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|manga109|
+
+**Description:** I wanted to try to make a model using box downscaling. The model works quite well so I am happy. Feel free to try it out.
+
+|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
+|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4|Wood|75,000|?|?|?|?|?|?|
 
 **Description:** *Comming Soon?*
