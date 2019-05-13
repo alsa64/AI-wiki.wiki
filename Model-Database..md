@@ -6,7 +6,7 @@
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4|Manga|?|4|?|?|100|Manga109|RRDB_PSNR_x4|
 
-**Description:** To bring balance to the force...also to upscale character textures for starwars games, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good uspcale for face textures for general purpose as well as basic starwars textures.
+**Description:** ?
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
