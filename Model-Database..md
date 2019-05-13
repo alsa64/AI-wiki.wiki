@@ -6,7 +6,9 @@
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4|Manga|?|4|?|?|100|Manga109|RRDB_PSNR_x4|
 
-**Description:** [LyonHrt:] "I think it just has the right balance, a bit of paper grain some realism and bold colours it’s the closest your going to get to all purpose"
+**Description:** / comming soon ? /
+
+> [LyonHrt:] "I think it just has the right balance, a bit of paper grain some realism and bold colours it’s the closest your going to get to all purpose"
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
