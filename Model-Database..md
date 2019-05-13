@@ -36,7 +36,7 @@
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Ground](https://drive.google.com/file/d/1dGmhHUPmb3lO9buX_Bt2nq97Nk5MCTb4/view)|ZaphodBreeblebox|4|Ground Textures|305,000|?|128|?|?|Custom (Ground textures Google)|?|
 
-**Description:** I wanted to try to make a model using box downscaling. The model works quite well so I am happy. Feel free to try it out.
+**Description:** Model trained on various pictures of dirt and grass using Google's image search.
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
