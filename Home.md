@@ -6,4 +6,4 @@ If you want to install [ESRGAN on Windows head here](https://github.com/alsa64/A
 
 Useful information and important links are [here](https://github.com/alsa64/AI-wiki/wiki/Useful-links-and-information).
 
-A list of custom models mostly trained by members of our community is [here](https://github.com/alsa64/AI-wiki/wiki/Model-Database.).
+A list of custom models mostly trained by members of our community is [here](https://github.com/alsa64/AI-wiki/wiki/Model-Database).
