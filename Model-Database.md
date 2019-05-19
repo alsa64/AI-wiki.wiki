@@ -55,13 +55,13 @@ As LyonHrt said:
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|manga109|
+|[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 
 **Description:** I wanted to try to make a model using box downscaling. The model works quite well so I am happy. Feel free to try it out.
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|manga109|
+|[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 
 **Description:** I wanted to try to make a model using box downscaling. The model works quite well so I am happy. Feel free to try it out.
 
@@ -81,15 +81,12 @@ As LyonHrt said:
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Normal Maps](https://mega.nz/#!Sq52DIQD!v01R93hb8Je0_8aaXLiZwKzOslDv7-FEri5_FW7H-Pw)|alsa64|4|Normal Maps|36,000|27|128|?|?|Custom (Normal Maps)|Skyrim Normal Maps|
+|[Normal Maps](https://mega.nz/#!Sq52DIQD!v01R93hb8Je0_8aaXLiZwKzOslDv7-FEri5_FW7H-Pw)|alsa64|4|Normal Maps|36,000|27|128|?|?|Custom (Normal Maps)|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|
+|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|Deorder|4|Skyrim Normal Maps|145,000|?|128|?|?|Skyrim Normal Maps|?|
 
-**Description:** My current model experiment, with a higher learning rate and insane n_workers and batch_size values. It is meant to be an alternative to @Deorder 's normal map model, that doesn't add BC1 compression to your normalmaps.
+**Description:** The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normalmaps.
 
-|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
-|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Skyrim Normal Maps](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|Deorder|4|Skyrim Normal Maps|145,000|?|128|?|?|Skyrim Normal Maps|?|
-
-**Description:** Trained on Skyrim's Normal Maps, including compression artifacts, so I have to redo this one.
+The second one was trained on Skyrim's Normal Maps, including compression artifacts, so it will have to be redone.
 
 ## Grayscale Upscaling
 
