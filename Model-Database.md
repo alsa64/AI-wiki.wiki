@@ -24,7 +24,7 @@ The Comic Book model was trained using still's from the film spiderman into the 
 |[Trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4|Star Wars|275,000|8|192|87|19,814|?|None|
 |[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
 
-### Description:
+### Description
 Trixie was made to bring balance to the force... Also to upscale **character textures for starwars games**, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good uspcale for **face textures for general purpose as well as basic starwars** textures.
 
 The Face Focus modes was designed for **slightly out of focus / blured images of faces**. It is aimed at **faces** / **hair**, but it can help to **improve other out of focused images too** as allways just try it.
@@ -60,7 +60,9 @@ The wood model was trained for Skyrim by Laeris.
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Skyrim Diffuse](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4|Skyrim Difuse Textures|105,000|?|128|?|?|Skyrim Diffuse Textures|?|
 
-**Description:** To be used with Skyrim's diffuse textures. Bit too sharp so I recommed to interpolating with the RDDB_ESRGAN_x4 model or mangaAttempt109 model See below for a link to Deorder's Google Drive for an already version.
+### Description
+
+To be used with Skyrim's diffuse textures. Bit too sharp so I recommed to interpolating with the RDDB_ESRGAN_x4 model or mangaAttempt109 model See below for a link to Deorder's Google Drive for an already version.
 
 ## Normal Map Upscaling
 
@@ -69,7 +71,9 @@ The wood model was trained for Skyrim by Laeris.
 |[Normal Maps](https://mega.nz/#!Sq52DIQD!v01R93hb8Je0_8aaXLiZwKzOslDv7-FEri5_FW7H-Pw)|alsa64|4|Normal Maps|36,000|27|128|?|?|Custom (Normal Maps)|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|
 |[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|Deorder|4|Skyrim Normal Maps|145,000|?|128|?|?|Skyrim Normal Maps|?|
 
-**Description:** The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normalmaps.
+### Description
+
+The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normalmaps.
 
 The second one was trained on Skyrim's Normal Maps, including compression artifacts, so it will have to be redone.
 
@@ -79,7 +83,9 @@ The second one was trained on Skyrim's Normal Maps, including compression artifa
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Skyrim Alpha](https://drive.google.com/file/d/1trYs4AuC9s2JWAbryHdNyy5cgYV-V8cH/view)|Deorder|4|Alpha Channel|105,000|?|128|?|?|Alpha Channels from Skyrim|?|
 
-**Description:** Trained to upscale grayscale images, like specular or alpha etc.
+### Description
+
+Trained to upscale grayscale images, like specular or alpha etc.
 
 ## Artifact Removal
 
@@ -95,7 +101,9 @@ The second one was trained on Skyrim's Normal Maps, including compression artifa
 |[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1|JPG compressed Images|130,000|1|?|150|937|Custom (Manga)|Failed Attempts|
 |[Dedither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
 
-**Description:**  Models to remove compression aritfacts. The BC1 take 2 model is better than my first BC1 model attempt for 1x, It also might improve the color difference somewhat. The Dataset is based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
+### Description
+
+Models to remove compression aritfacts. The BC1 take 2 model is better than my first BC1 model attempt for 1x, It also might improve the color difference somewhat. The Dataset is based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
 
 ## Dual Purpose
 
@@ -104,7 +112,9 @@ The second one was trained on Skyrim's Normal Maps, including compression artifa
 |[dither_4x_flickr2k_sr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|Jacob_|4|Ordered Dithering|280,000|20|128|?|2650|Flickr2K|?|
 |[dither_4x_flickr2k_esrgan](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|Jacob_|4|Ordered Dithering|280,000|16|128|?|2650|OST|[dither_4x_flickr2k_sr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|
 
-**Description:** SR model trained on photos downscaled with ordered dithering (256 colors). Should be interpolated with the ESRGAN model below, sample is with alpha 0.7. For the ESRGAN model I started with the SR model and continued training using the OST dataset ([sample](https://imgsli.com/MzU0OQ)).
+### Description
+
+SR model trained on photos downscaled with ordered dithering (256 colors). Should be interpolated with the ESRGAN model below, sample is with alpha 0.7. For the ESRGAN model I started with the SR model and continued training using the OST dataset ([sample](https://imgsli.com/MzU0OQ)).
 
 ## Others
 
@@ -112,14 +122,16 @@ The second one was trained on Skyrim's Normal Maps, including compression artifa
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[normals generator](https://drive.google.com/file/d/1uksv1uyyZjQcU4567OrfU0w2NECcG8dY/view)|LyonHrt|1|Difuse to Normal|215,000|1|128|45|4,536|Custom (?)|none|
 
-**Description:**  The model was trained on dithered tiles using either Riemersma or FloydSteinberg with 32 to 512 colors randomly.
+### Description
+
+The model was trained on dithered tiles using either Riemersma or FloydSteinberg with 32 to 512 colors randomly.
 
 ## Other Sources:
 
 [Deorder's Skyrim Model Google Drive](https://drive.google.com/drive/folders/1m1sgHiSZkmI4NbiXeBEZasf94WPqEsNF)
 
-**Description:** Contains interpolated models in addition to models that are on this wiki.
+### Description
+
+Contains interpolated models in addition to models that are on this wiki.
 
 [Cartoon Painted Models](https://esrgan.blogspot.com/2019/01)
-
-**Description:** I won't add direct links for now.
