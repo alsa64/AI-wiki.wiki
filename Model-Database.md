@@ -1,21 +1,19 @@
 # ESRGAN Models
 
-## Upscaling (RGB / Difuse Textures)
+## Upscaling - Drawings 
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4|Manga|?|4|?|?|100|Manga109|RRDB_PSNR_x4|
+|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4|Manga|125,000|8|128|?|3393|Falcon Fanart|RRDB_PSNR_x4|
+|[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4|Comic / Drawings|115,000|8|128|592|1548|Custom (Spiderman)|none|
 
-**Description:** *Comming Soon?*
-
-As LyonHrt said: 
+**Description:** Manga109Attempt is slightly blurry, but performs well as a general upscaler as LyonHrt said: 
 > "I think it just has the right balance, a bit of paper grain some realism and bold colours it’s the closest your going to get to all purpose"
 
-|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
-|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4|Manga|125,000|8|128|?|3393|Falcon Fanart|RRDB_PSNR_x4|
+Falcon Fanart tries to improve upon it with the goal of removing checkerboard patterns / and dithering. It has oil colour based shading with sharp lines.
 
-**Description:** Model using the fan artist falcoon dataset, similar to manga109 removes checkerboard/dithering has oil colour based shading with sharp lines.
+The Comic Book model was trained using still's from the film spiderman into the spiderverse, has a comic book crosshatch shading effect to the images. [Sample](https://cdn.discordapp.com/attachments/547950274313191425/564427623204388864/6de7c88f.png)
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
@@ -40,12 +38,6 @@ As LyonHrt said:
 |[Forest](https://drive.google.com/open?id=12fR-pWw6YL2ZbS6EDvrAeOVoQHWkWl5L)|LyonHrt|4|Wood / Leaves|160,000|8|192|590|2.2K|Custom(?)|none|
 
 **Description:** Forest texture model focused on trees/leaves/bark and stone can be used for double upscaling for even more detail. [Sample](https://imgsli.com/MzI2Nw)
-
-|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
-|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4|Comic / Drawings|115,000|8|128|592|1548|Custom (Spiderman)|none|
-
-**Description:** A comic book model using still's from the film spiderman into the spiderverse, has a comic book crosshatch shading effect to the images. [Sample](https://cdn.discordapp.com/attachments/547950274313191425/564427623204388864/6de7c88f.png)
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
