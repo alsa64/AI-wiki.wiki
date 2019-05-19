@@ -25,6 +25,12 @@ As LyonHrt said:
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
+|[4x_face_focus_275k](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
+
+**Description:** A face upscaler designed for slightly out of focus/blured images. Aimed at faces/hair, it can help improve other out of focused images.
+
+|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
+|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Map](https://drive.google.com/open?id=1xPzqzTG5L6y5I0U3W0oQjexwGF5zfG32)|LyonHrt|4|Map / Old Paper with text|120,000|8|192|361|2311|Custom(Scans)|none|
 
 **Description:** A map model. Trained on maps, old documents, papers and various styles of typefaces/fonts. Based on a dataset contributed by alsa64. [Sample](https://imgsli.com/MzMwNw)
