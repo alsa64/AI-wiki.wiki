@@ -25,7 +25,7 @@ As LyonHrt said:
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[4x_face_focus_275k](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
+|[face focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
 
 **Description:** A face upscaler designed for slightly out of focus/blured images. Aimed at faces/hair, it can help improve other out of focused images.
 
