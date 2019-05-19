@@ -19,13 +19,13 @@ As LyonHrt said:
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4|Star Wars|275,000|8|192|87|19,814|?|None|
+|[Trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4|Star Wars|275,000|8|192|87|19,814|?|None|
 
 **Description:** To bring balance to the force...also to upscale character textures for starwars games, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good uspcale for face textures for general purpose as well as basic starwars textures.
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[face focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
+|[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
 
 **Description:** A face upscaler designed for slightly out of focus/blured images. Aimed at faces/hair, it can help improve other out of focused images.
 
