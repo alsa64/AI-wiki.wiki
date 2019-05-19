@@ -39,6 +39,7 @@ The Face Focus modes was designed for **slightly out of focus / blured images of
 |[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 |[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 |[Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4|Wood|75,000|?|?|?|?|?|?|
+|[Skyrim Diffuse](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4|Skyrim Difuse Textures|105,000|?|128|?|?|Skyrim Diffuse Textures|?|
 
 ### Description
 
@@ -54,15 +55,7 @@ The Armory model was trained with **modded textures form Skyrim**, including **C
 
 The wood model was trained for Skyrim by Laeris.
 
-
-
-|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
-|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Skyrim Diffuse](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4|Skyrim Difuse Textures|105,000|?|128|?|?|Skyrim Diffuse Textures|?|
-
-### Description
-
-To be used with Skyrim's diffuse textures. Bit too sharp so I recommed to interpolating with the RDDB_ESRGAN_x4 model or mangaAttempt109 model See below for a link to Deorder's Google Drive for an already version.
+The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommed to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model See below for a link to Deorder's Google Drive for an already interpolated version.
 
 ## Normal Map Upscaling
 
