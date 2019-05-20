@@ -11,11 +11,11 @@
 ### Description
 
 Manga109Attempt is slightly blurry, but performs well as a general upscaler as LyonHrt said: 
-> "I think it just has the right balance, a bit of paper grain some realism and bold colours it’s the closest your going to get to all purpose"
+> "I think it just has the right balance, a bit of paper grain some realism and bold colors it’s the closest your going to get to all purpose"
 
 Falcon Fanart tries to improve upon it with the goal of removing checkerboard patterns / and dithering. It has oil colour based shading with sharp lines.
 
-The Comic Book model was trained using still's from the film spiderman into the spiderverse, has a comic book crosshatch shading effect to the images. [Sample](https://cdn.discordapp.com/attachments/547950274313191425/564427623204388864/6de7c88f.png)
+The Comic Book model was trained using stills from the film spiderman into the spiderverse, has a comic book crosshatch shading effect to the images. [Sample](https://cdn.discordapp.com/attachments/547950274313191425/564427623204388864/6de7c88f.png)
 
 ## Upscaling - Characters and Faces 
 
@@ -25,9 +25,9 @@ The Comic Book model was trained using still's from the film spiderman into the 
 |[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4|Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
 
 ### Description
-Trixie was made to bring balance to the force... Also to upscale **character textures for starwars games**, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good uspcale for **face textures for general purpose as well as basic starwars** textures.
+Trixie was made to bring balance to the force... Also to upscale **character textures for star wars games**, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good upscale for **face textures for general purpose as well as basic star wars** textures.
 
-The Face Focus modes was designed for **slightly out of focus / blured images of faces**. It is aimed at **faces** / **hair**, but it can help to **improve other out of focused images too** as allways just try it.
+The Face Focus modes was designed for **slightly out of focus / blurred images of faces**. It is aimed at **faces** / **hair**, but it can help to **improve other out of focused images too** as always just try it.
 
 ## Upscaling - Specialized
 
@@ -55,7 +55,7 @@ The Armory model was trained with **modded textures form Skyrim**, including **C
 
 The wood model was trained for Skyrim by Laeris.
 
-The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommed to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model See below for a link to Deorder's Google Drive for an already interpolated version.
+The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommend to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model See below for a link to Deorder's Google Drive for an already interpolated version.
 
 ## Normal Map Upscaling
 
@@ -66,7 +66,7 @@ The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures.
 
 ### Description
 
-The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normalmaps.
+The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normal maps.
 
 The second one was trained on Skyrim's Normal Maps, including compression artifacts, so it will have to be redone.
 
@@ -96,7 +96,7 @@ Trained to upscale grayscale images, like specular or alpha etc.
 
 ### Description
 
-Models to remove compression aritfacts. The BC1 take 2 model is better than my first BC1 model attempt for 1x, It also might improve the color difference somewhat. The Dataset is based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
+Models to remove compression artifacts. The BC1 take 2 model is better than my first BC1 model attempt for 1x, It also might improve the color difference somewhat. The Dataset is based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
 
 ## Dual Purpose
 
@@ -113,11 +113,11 @@ SR model trained on photos downscaled with ordered dithering (256 colors). Shoul
 
 |Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[normals generator](https://drive.google.com/file/d/1uksv1uyyZjQcU4567OrfU0w2NECcG8dY/view)|LyonHrt|1|Difuse to Normal|215,000|1|128|45|4,536|Custom (?)|none|
+|[normal generator](https://drive.google.com/file/d/1uksv1uyyZjQcU4567OrfU0w2NECcG8dY/view)|LyonHrt|1|Difuse to Normal|215,000|1|128|45|4,536|Custom (?)|none|
 
 ### Description
 
-The model was trained on dithered tiles using either Riemersma or FloydSteinberg with 32 to 512 colors randomly.
+The model was on pairs of diffuse textures and normal maps.
 
 ## Other Sources:
 
