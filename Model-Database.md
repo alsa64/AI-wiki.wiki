@@ -55,7 +55,7 @@ The Armory model was trained with **modded textures form Skyrim**, including **C
 
 The wood model was trained for Skyrim by Laeris.
 
-The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommend to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model See below for a link to Deorder's Google Drive for an already interpolated version.
+The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommend to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model, look in [Deorder's Skyrim Model Google Drive](https://drive.google.com/drive/folders/1m1sgHiSZkmI4NbiXeBEZasf94WPqEsNF) for an already interpolated version.
 
 ## Normal Map Upscaling
 
@@ -126,11 +126,5 @@ SR model trained on photos downscaled with ordered dithering (256 colors). Shoul
 The model was trained on pairs of diffuse textures and normal maps.
 
 ## Other Sources:
-
-[Deorder's Skyrim Model Google Drive](https://drive.google.com/drive/folders/1m1sgHiSZkmI4NbiXeBEZasf94WPqEsNF)
-
-### Description
-
-Contains interpolated models in addition to models that are on this wiki.
 
 [Cartoon Painted Models](https://esrgan.blogspot.com/2019/01)
