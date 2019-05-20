@@ -12,6 +12,6 @@ This will tell us the most important information on a glance.
 **HR_size:** Probably either 128 or 192
 **Epoch:** The amounts of Epochs you trained you model on
 **Dataset_size:** How many images were in your training HR folder
-**Dataset** Did you use a public Dataset or your own? What is in it?
+**Dataset:** Did you use a public Dataset or your own? What is in it?
 **Pretrained_Model_G:** What model did you use as a base
 ```
