@@ -123,7 +123,7 @@ SR model trained on photos downscaled with ordered dithering (256 colors). Shoul
 
 ### Description
 
-The model was on pairs of diffuse textures and normal maps.
+The model was trained on pairs of diffuse textures and normal maps.
 
 ## Other Sources:
 
