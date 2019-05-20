@@ -96,7 +96,13 @@ Trained to upscale grayscale images, like specular or alpha etc.
 
 ### Description
 
-Models to remove compression artifacts. The BC1 take 2 model is better than my first BC1 model attempt for 1x, It also might improve the color difference somewhat. The Dataset is based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
+Models to remove compression artifacts. 
+
+The **BC1 take 2 model is better than my first BC1 model (BC1 take 1)**, It also might improve edges and tone differences between before and after somewhat. The Dataset was based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
+
+JPG gets compressed witch a Quality Percentage between 0 and 100. So depending on how bad your JPEGs are compressed, choose the model of your choice. You can use [ImageMagick](https://imagemagick.org/index.php) to guess the Quality percentage, but keep in mind that it might be wrong, since the image might have been resaved.
+
+Dithering is an older compression method, where the amount of color gets reduced, if your image has few colors or banding try the Dedither model.
 
 ## Dual Purpose
 
