@@ -26,10 +26,18 @@ Before you start, make sure that your **driver is up-to-date** if you have an **
     ```bash
     pip install https://download.pytorch.org/whl/cu100/torch-1.1.0-cp37-cp37m-win_amd64.whl
     ```
+    then:
+    ```bash
+    pip install https://download.pytorch.org/whl/cu100/torchvision-0.3.0-cp37-cp37m-win_amd64.whl
+    ```
     ![cmd-NV](https://github.com/alsa64/AI-wiki/raw/master/res/7-Nvidia.jpg)
     2. If you have an AMD / Intel graphic card enter the following command in the cmd:
     ```bash
     pip install https://download.pytorch.org/whl/cpu/torch-1.1.0-cp37-cp37m-win_amd64.whl
+    ```
+    then:
+    ```bash
+    pip install https://download.pytorch.org/whl/cpu/torchvision-0.3.0-cp37-cp37m-win_amd64.whl
     ```
     ![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/7-CPU.jpg)
     3. If the command won't work for you, please report it and get a new one in the meantime here [Pytorch Website](https://pytorch.org/get-started/locally/). Select Stable, Windows, Pip, your Python version and your cuda version (should be the newest) or None for AMD / Intel users.
