@@ -22,7 +22,7 @@ Before you start, make sure that your **driver is up-to-date** if you have an **
 6. Press <Windows/Super key> + R. Enter `cmd` and click on `OK`
 ![6-run](https://github.com/alsa64/AI-wiki/raw/master/res/6-run.jpg)
 7. We will now install Pytorch:
-    1. If you have a Nvidia graphic card enter the following command in the cmd:
+    1. If you have a **Nvidia** graphic card enter the following command in the cmd:
     ```bash
     pip install https://download.pytorch.org/whl/cu100/torch-1.1.0-cp37-cp37m-win_amd64.whl
     ```
@@ -31,7 +31,7 @@ Before you start, make sure that your **driver is up-to-date** if you have an **
     pip install https://download.pytorch.org/whl/cu100/torchvision-0.3.0-cp37-cp37m-win_amd64.whl
     ```
     ![cmd-NV](https://github.com/alsa64/AI-wiki/raw/master/res/7-Nvidia.jpg)
-    2. If you have an AMD / Intel graphic card enter the following command in the cmd:
+    2. If you have an **AMD / Intel** graphic card enter the following command in the cmd:
     ```bash
     pip install https://download.pytorch.org/whl/cpu/torch-1.1.0-cp37-cp37m-win_amd64.whl
     ```
