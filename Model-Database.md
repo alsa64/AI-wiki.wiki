@@ -93,7 +93,9 @@ Trained to upscale grayscale images, like specular or alpha etc.
 |[JPG (60-80%)](https://mega.nz/#!6j4RRQBD!3CX7XN9ZEAeWR3aXBAsDRpxSfKbM8zR1N9GXgbP38Ig)|alsa64|1|JPG compressed Images|91,000|2|128|27|~6.5K|Custom (Photos / Manga)|[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|
 |[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|alsa64|1|JPG compressed Images|162,000|2|128|51|~6.5K|Custom (Photos / Manga)|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|
 |[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1|JPG compressed Images|130,000|1|?|150|937|Custom (Manga)|Failed Attempts|
-|[Dedither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
+|[DeDither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
+|[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1|Oversharpened Images|310,000|1|128|48|~3K|Custom (?)|Failed attempt|
+|[AntiAliasing](https://de-next.owncube.com/index.php/s/mmYCcK4H3rQQR5Y)|twittman|1|Images with pixelated edges|200,000|1|128|440|656|Custom (?)|none|
 
 ### Description
 
@@ -104,6 +106,10 @@ The **BC1 take 2 model is better than my first BC1 model (BC1 take 1)**, It also
 JPG gets compressed witch a Quality Percentage between 0 and 100. So depending on how bad your JPEGs are compressed, choose the model of your choice. You can use [ImageMagick](https://imagemagick.org/index.php) to guess the Quality percentage, but keep in mind that it might be wrong, since the image might have been resaved.
 
 Dithering is an older compression method, where the amount of color gets reduced, if your image has few colors or banding try the Dedither model.
+
+The DeSharpen model was made for rare particular cases when the image was destroyed by applying noise, i.e. game textures or any badly exported photos. If your image does not have any oversharpening, it won't hurt them, leaving as is. In theory, this model knows when to activate and when to skip, also can successfully remove artifacts if only some parts of the image are oversharpened, for example in image consisting of several combined images, 1 of them with sharpen noise. It is made to remove sharpen noise, particulary made with Photoshop "sharpen" or "sharpen more" filters OR Imagemagick's -sharpen directive with several varying parameters of Radius and Sigma, from subtle 0.3x0.5 to something extreme like 8x2, somewhere about that.
+
+AntiAliasing is for smoothing jagged edges in images and textures.
 
 ## Dual Purpose
 
