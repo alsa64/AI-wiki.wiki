@@ -1,1 +1,0 @@
-This page was migrated to Using ESRGAN
