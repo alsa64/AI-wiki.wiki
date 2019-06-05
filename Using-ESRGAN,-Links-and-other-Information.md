@@ -7,21 +7,19 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 
 - ESRGAN is limited by the amount of VRAM you have.
 
-**But** there are ways around both. Head over to [Useful links and information](https://github.com/alsa64/AI-wiki/wiki/Useful-links-and-information) for a few of them. At the time of writing this there are two main tools used to solve this:
+**But** there are ways around both. At the time of writing this there are two main tools used to solve this:
 
 1. Deorder's scripts: 
    - They require **Bash** and **imagemagick**, both of which are available for **Windows, Linux and MacOS**, on Windows you can use [git bash](https://git-scm.com/downloads), [msys2](https://www.msys2.org/) or [Cygwin](https://cygwin.com/). There are others, but those are the main options.
    - They run from a bash terminal. That makes them harder to use for many people who never used a CLI (command line interface) tool, but allow for an incredible automation potential as well as being usable for a lot of other Neural Networks aside from ESRGAN / BasicSR.
    - **Don’t** use [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) (Windows Subsystem for Linux) if you run ESRGAN on a **NVIDIA** GPU since WSL **doesn’t support GPU acceleration**, which makes it unable to run ESRGAN in CUDA mode.
-1. Crop-Upscale-Merge
+2. Crop-Upscale-Merge
    - **Windows only** for now. (Linux support is being worked on by the author, there is a branch on GitHub, if you want to try to build it yourself)
    - **Easy** to use **GUI** which makes it easy to use for users who don't love CLI yet :P .
    - Has a **lot of advanced options** available wihtout the need to write any scripts.
    -  Because it isn't scriptable, it is basically a less powerful version of Deorder's scripts, but it has a GUI and is nice and easy to use.
    -  Image splitting is less limited than with Deorder's scripts.
    -  [PrincessPotato / Kartoffel made a Guide for it that includes installation instructions for ESRGAN](https://www.youtube.com/watch?v=fWQGRN5CiA0)
-
-Feel free to read up more detailed information on the wiki page linked above.
 
 ## The official Way (ESRGAN only)
 
