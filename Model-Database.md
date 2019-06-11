@@ -7,6 +7,7 @@
 |[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4|Manga|?|4|?|?|100|Manga109|RRDB_PSNR_x4|
 |[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4|Manga|125,000|8|128|?|3393|Falcon Fanart|RRDB_PSNR_x4|
 |[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4|Comic / Drawings|115,000|8|128|592|1548|Custom (Spiderman)|none|
+|[ad_test_tf](https://www41.zippyshare.com/v/PVqPgXNB/file.html)|PRAGMA|4|Cartoon / Netflix|5,000|16|128|?|30000|Custom (American Dad)|PSNRx4|
 
 ### Description
 
@@ -16,6 +17,8 @@ Manga109Attempt is slightly blurry, but performs well as a general upscaler as L
 Falcon Fanart tries to improve upon it with the goal of removing checkerboard patterns / and dithering. It has oil colour based shading with sharp lines.
 
 The Comic Book model was trained using stills from the film spiderman into the spiderverse, has a comic book crosshatch shading effect to the images. [Sample](https://cdn.discordapp.com/attachments/547950274313191425/564427623204388864/6de7c88f.png)
+
+The ad_test_tf model was designed for upscaling American Dad NTSC DVD frames (originally at 480p) to match the quality and style of Netflix's equivalent 1080p WEB-DL, which includes a slight desaturation of colors.
 
 ## Upscaling - Characters and Faces 
 
