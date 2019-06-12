@@ -97,6 +97,7 @@ Trained to upscale grayscale images, like specular or alpha etc.
 |[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|alsa64|1|JPG compressed Images|162,000|2|128|51|~6.5K|Custom (Photos / Manga)|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|
 |[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1|JPG compressed Images|130,000|1|?|150|937|Custom (Manga)|Failed Attempts|
 |[DeDither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
+|[dither_4x_flickr2k_esrgan, dither_4x_flickr2k_psnr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|buildist|4|Ordered dithering|280,000|16|128|?|2640, ~8k|Flickr2K, OST dithered with GIMP|none|
 |[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1|Oversharpened Images|310,000|1|128|48|~3K|Custom (?)|Failed Attempts|
 |[AntiAliasing](https://de-next.owncube.com/index.php/s/mmYCcK4H3rQQR5Y)|twittman|1|Images with pixelated edges|200,000|1|128|440|656|Custom (?)|none|
 
@@ -110,20 +111,11 @@ JPG gets compressed witch a Quality Percentage between 0 and 100. So depending o
 
 Dithering is an older compression method, where the amount of color gets reduced, if your image has few colors or banding try the Dedither model.
 
+Ordered dithering is a less common form of dithering that results in distinctive checkerboard/crosshatch patterns, which are misinterpreted as texture by models not trained on it. It's often used on GIFs because the pattern is stable between frames. For the 4x model, start with the ESRGAN model, and interpolate with the PSNR model if the result is too sharp.
+
 The DeSharpen model was made for rare particular cases when the image was destroyed by applying noise, i.e. game textures or any badly exported photos. If your image does not have any oversharpening, it won't hurt them, leaving as is. In theory, this model knows when to activate and when to skip, also can successfully remove artifacts if only some parts of the image are oversharpened, for example in image consisting of several combined images, 1 of them with sharpen noise. It is made to remove sharpen noise, particulary made with Photoshop "sharpen" or "sharpen more" filters OR Imagemagick's -sharpen directive with several varying parameters of Radius and Sigma, from subtle 0.3x0.5 to something extreme like 8x2, somewhere about that.
 
 AntiAliasing is for smoothing jagged edges in images and textures.
-
-## Dual Purpose
-
-|Name|Author|Scale|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
-|----|------|-----|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[dither_4x_flickr2k_sr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|Jacob_|4|Ordered Dithering|280,000|20|128|?|2650|Flickr2K|?|
-|[dither_4x_flickr2k_esrgan](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|Jacob_|4|Ordered Dithering|280,000|16|128|?|2650|OST|[dither_4x_flickr2k_sr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|
-
-### Description
-
-SR model trained on photos downscaled with ordered dithering (256 colors). Should be interpolated with the ESRGAN model below, sample is with alpha 0.7. For the ESRGAN model I started with the SR model and continued training using the OST dataset ([sample](https://imgsli.com/MzU0OQ)).
 
 ## Others
 
