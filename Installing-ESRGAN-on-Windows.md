@@ -61,7 +61,7 @@ pip install opencv-python
 ![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/11-explorer.jpg)
 13. Now it is time to download and install the default ESRGAN models:
     1. Go to the [ESRGAN Pretrained Models Google Drive](https://drive.google.com/drive/folders/17VYV_SoZZesU6mbxz2dMAIccSSlqLecY)
-    2. Download both files.
+    2. Download the two `_old_arch.pth` files.
     3. Put the two `.pth` files that you have just downloaded into your `models` folder in your `esrgan` folder 
         1. For example in: 
         ```
