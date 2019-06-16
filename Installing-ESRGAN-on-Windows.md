@@ -44,16 +44,16 @@ Before you start, make sure that your **driver is up-to-date** if you have an **
 8. Press Enter.
 9. Now we install the other requirements for running and training ESRGAN and SFTGAN. Enter:
 ```bash
-pip install numpy opencv-python torchvision
+pip install opencv-python
 ```
-![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/8-pip.jpg)
+![cmd-others](https://github.com/alsa64/AI-wiki/raw/master/res/8-pip.jpg)
 
 10. Choose a folder where you want to install ESRGAN. Because of the maximum path length limitation in windows, I recommend something as short as possible like: `C:\ctp\esrgan\`
     1. Create a folder called `ctp` (That will come in handy if you want to install Deorders scripts later)
     2. In the `ctp` folder create a folder called `esrgan`
     3. Open the `esrgan` folder.
 11. Now it is time to download ESRGAN:
-    1. Go to [the ESRGAN GitHub Repo](https://github.com/xinntao/ESRGAN)
+    1. Go to [the ESRGAN GitHub Repo (old model structure)](https://github.com/xinntao/ESRGAN/tree/aceb85730832001ec1fa3a77bd6856b75e1d0e87)
     2. Click on `Clone or Download`
     3. Click on `Download ZIP`
 ![cmd-CPU](https://github.com/alsa64/AI-wiki/raw/master/res/10-github.jpg)
