@@ -144,5 +144,6 @@ The model was trained on pairs of diffuse textures and normal maps.
 
 In addition to that all models by:
 - alsa/alsa64 
+
 have the following additional restriction:
 - You can't sell results generated with a model using that license.
