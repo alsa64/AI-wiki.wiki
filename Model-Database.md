@@ -136,9 +136,13 @@ The model was trained on pairs of diffuse textures and normal maps.
 ## License:
 
 [GNU GLPv3](https://github.com/alsa64/AI-wiki/blob/master/LICENSE):
-- You can't sell results generated with a model using that license.
 - You can't sell the model under that license
 - If you modify, interpolate or use the model as a pretrained model for your own model and share results of your resulting model, it will have to be under the same license, meaning that you can't sell it.
 - You have to state that you used the model and its author for your results.
 - You have to state any changes you made to the model.
 - There are other points, but those are the main ones.
+
+In addition to that all models by:
+- alsa/alsa64 
+have the following additional restriction:
+- You can't sell results generated with a model using that license.
