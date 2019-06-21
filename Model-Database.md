@@ -20,6 +20,14 @@ The Comic Book model was trained using stills from the film spiderman into the s
 
 The ad_test_tf model was designed for upscaling American Dad NTSC DVD frames (originally at 480p) to match the quality and style of Netflix's equivalent 1080p WEB-DL, which includes a slight desaturation of colors.
 
+## Upscaling - Realistic (photos, prerendered 3D, etc)
+|Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
+|----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
+|[4xBox](https://drive.google.com/file/d/1KToK9mOz05wgxeMaWj9XFLOE4cnvo40D/view?usp=sharing)|buildist|4|GPLv3|Realstic|390,000|8|192|268|11,577|Flickr2K+Div2K+OST|PSNR model from same data|
+
+### Description
+4xBox was meant to be an improvement on the RRDB_ESRGAN_x4 model ([comparison](https://imgsli.com/NDEwMw)). It's also trained on photos, but with a much larger dataset which was downscaled with linear interpolation (box filter) instead of bicubic.
+
 ## Upscaling - Characters and Faces 
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
