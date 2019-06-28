@@ -54,9 +54,9 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 |[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|GNU GPLv3|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 |[Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4||Wood|75,000|?|?|?|?|?|?|
 |[Skyrim Diffuse](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4||Skyrim Difuse Textures|105,000|?|128|?|?|Skyrim Diffuse Textures|?|
-|[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90,000|8|128|368|1897|custom xbrz up-scaled|none|
+|[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90,000|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
 |[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80,000|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
-|[Xbrz+DD](https://drive.google.com/open?id=1h5YufgcS1jbCdqwsw7dye0DvLj3kIfox)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|260,000|8|128|1362|1,523|custom de-dithered xbrz|xbrz|
+|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90,000|8|128|470|1,523|custom de-dithered xbrz|xbrz|
 ### Description
 
 The map model was trained on **maps, old documents, papers and various styles of typefaces/fonts**. Based on a dataset contributed by alsa64. [Sample](https://imgsli.com/MzMwNw)
