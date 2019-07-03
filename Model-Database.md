@@ -101,7 +101,7 @@ Trained to upscale grayscale images, like specular or alpha etc.
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|alsa64|1|GNU GPLv3|BC1 Compression|100,000|2|128|111|1,800|Custom (Photos)|Failed Attempts|
-|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)|alsa64|1|GNU GPLv3|BC1 Compression|260,850|2|128|106|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
+|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)|alsa64|1|GNU GPLv3|BC1 Compression|260,850|2|128|106|4,7K|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
 |[BC1 take 3 Noise Aggressive](https://mega.nz/#!qjYGXahZ!_y98olCWVgRXFZkApNv2Pfm7SrLGm4oC-_gEC7UYZAo)|alsa64|1|GNU GPLv3|BC1 Compression|400,000|2|128|26|28,985|Custom (just about everything)|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)
 |[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|alsa64|1|GNU GPLv3|JPG compressed Images|178,178|2|128|52|6230|Custom (Photos / Manga)|[JPG (20-40%)](https://mega.nz/#!OzpFHYAD!0swA_J18bSygyVgMHac3P4kkBx6ZYUHNnL9qXhiu-9I)|
 |[JPG (20-40%)](https://mega.nz/#!OzpFHYAD!0swA_J18bSygyVgMHac3P4kkBx6ZYUHNnL9qXhiu-9I)|alsa64|1|GNU GPLv3|JPG compressed Images|140,798|2|128|42|6230|Custom (Photos / Manga)|[JPG (40-60%)](https://mega.nz/#!Kr5Q1C7C!yq4910SjvAyMS_40IhrOsShA21OXdP8rxfiMsEuYbW8)|
@@ -109,7 +109,7 @@ Trained to upscale grayscale images, like specular or alpha etc.
 |[JPG (60-80%)](https://mega.nz/#!6j4RRQBD!3CX7XN9ZEAeWR3aXBAsDRpxSfKbM8zR1N9GXgbP38Ig)|alsa64|1|GNU GPLv3|JPG compressed Images|91,000|2|128|27|~6.5K|Custom (Photos / Manga)|[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|
 |[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|alsa64|1|GNU GPLv3|JPG compressed Images|162,000|2|128|51|~6.5K|Custom (Photos / Manga)|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|
 |[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1||JPG compressed Images|130,000|1|?|150|937|Custom (Manga)|Failed Attempts|
-|[Cinepak](https://de-next.owncube.com/index.php/s/wKjLmYsq7M5JAmx)|twittman|1||Cinepak, msvideo1 and Roq|200,000|1|128|21|~8000|Custom (Manga)|none|
+|[Cinepak](https://de-next.owncube.com/index.php/s/wKjLmYsq7M5JAmx)|twittman|1||Cinepak, msvideo1 and Roq|200,000|1|128|21|~8K|Custom (Manga)|none|
 |[DeDither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|GNU GPLv3|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
 |[dither_4x_flickr2k_esrgan, dither_4x_flickr2k_psnr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|buildist|4||Ordered dithering|280,000|16|128|?|2640, ~8k|Flickr2K, OST dithered with GIMP|none|
 |[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1||Oversharpened Images|310,000|1|128|48|~3K|Custom (?)|Failed Attempts|
