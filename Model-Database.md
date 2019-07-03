@@ -110,7 +110,6 @@ Trained to upscale grayscale images, like specular or alpha etc.
 |[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|alsa64|1|GNU GPLv3|JPG compressed Images|162,000|2|128|51|~6.5K|Custom (Photos / Manga)|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|
 |[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1||JPG compressed Images|130,000|1|?|150|937|Custom (Manga)|Failed Attempts|
 |[Cinepak](https://de-next.owncube.com/index.php/s/wKjLmYsq7M5JAmx)|twittman|1||Cinepak, msvideo1 and Roq|200,000|1|128|21|~8000|Custom (Manga)|none|
-
 |[DeDither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|GNU GPLv3|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
 |[dither_4x_flickr2k_esrgan, dither_4x_flickr2k_psnr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|buildist|4||Ordered dithering|280,000|16|128|?|2640, ~8k|Flickr2K, OST dithered with GIMP|none|
 |[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1||Oversharpened Images|310,000|1|128|48|~3K|Custom (?)|Failed Attempts|
@@ -123,6 +122,8 @@ Models to remove compression artifacts.
 The **BC1 take 2 model is better than my first BC1 model (BC1 take 1)**, It also might improve edges and tone differences between before and after somewhat. The Dataset was based on the JPG dataset, slightly balanced to contain less manga styled images. Note that BC1 compression is also used for the RGB channel in BC3. BC1=DXT1, BC3=DXT5. Do not use any of them for uncompressed textures.
 
 JPG gets compressed witch a Quality Percentage between 0 and 100. So depending on how bad your JPEGs are compressed, choose the model of your choice. You can use [ImageMagick](https://imagemagick.org/index.php) to guess the Quality percentage, but keep in mind that it might be wrong, since the image might have been resaved.
+
+The Cinepak model removes movie compressions artifacts from older video compression methods like Cinepak, msvideo1 and Roq.
 
 Dithering is an older compression method, where the amount of color gets reduced, if your image has few colors or banding try the Dedither model.
 
