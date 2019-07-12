@@ -11,6 +11,7 @@
 |[De-Toon](https://drive.google.com/open?id=1uJvdx3g3GEY0VxMnHb0ItBvoc6pmGvuH)|LyonHrt|4||Toon Shading / Sprite|225,000|8|128|525|7,117|Custom Toon-style photos|RRDB_PSNR_x4|
 |[Unholy02](https://1drv.ms/u/s!Aip-EMByJHY20lUFCoOjzd5qxjUm)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
+|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30000|2|128|?|173|CG-Painted Anime|Manga109v2|
 
 ### Description
 
@@ -25,7 +26,9 @@ The ad_test_tf model was designed for upscaling American Dad NTSC DVD frames (or
 
 De-Toon, is a model that does the opposite of tooning an image. It takes toon style shading and detail, and attempts to make it realistic. Its very sensitive, and can be used on small sprites, to large images. Also included is a alt version, which is less sharp.
 
-Unholy02 and Unholy03 were created by interpolating a whole bunch of models about 30 times, mainly with the Dinjerr's own WaifuGAN model and RRDB_esrgan. It's a unique construction, hence the lack of defined information seen above. It's intended for upscaling CG-painted anime images with light outlines and produces sharper, cleaner, and more aggressive results than manga109, but may produce unnecessary outlines or details when faced with noise, so be wary of jpegs.
+Unholy02 and Unholy03 were created by interpolating a whole bunch of models about 30 times, mainly with the Dinjerr's own WaifuGAN model and RRDB_esrgan. It's intended for upscaling CG-painted anime images with light outlines and produces sharper, cleaner, and more aggressive results than manga109, but may produce unnecessary outlines or details when faced with noise, so be wary of jpegs.
+
+WaifuGAN v3 is Dinjerr's third attempt at training from a mostly anime dataset sourced from image boards and is intended for upscaling CG-painted anime with variable outlines. Only PNGs were used, mainly with brush strokes and gradients. Texturised images avoided as much as possible. If too generative, tone down by interpolating with a softer model.
 
 ## Upscaling - Realistic (photos, prerendered 3D, etc)
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
