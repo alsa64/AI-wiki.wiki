@@ -42,8 +42,9 @@ WaifuGAN v3 is Dinjerr's third attempt at training from a mostly anime dataset s
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4||Star Wars|275,000|8|192|87|19,814|?|None|
-|[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4||Face De-blur|275,000|8|192|455|4,157|Faces|RRDB_PSNR_x4|
+|[Trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4||Star Wars|275K|8|192|87|19,814|?|None|
+|[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4||Face De-blur|275K|8|192|455|4,157|Custom (Faces)|RRDB_PSNR_x4|
+|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|Twittman|4||Face Upscaling|250K|10|128|967|3,765|Custom (Faces)|[4xESRGAN](https://mega.nz/#!uhAVEaAA!qfwIQ44Ba3rXMAb2-M3aM3zFBCwzmyQ64IO_0O-csJE)|
 
 ### Description
 Trixie was made to bring balance to the force... Also to upscale **character textures for star wars games**, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good upscale for **face textures for general purpose as well as basic star wars** textures.
