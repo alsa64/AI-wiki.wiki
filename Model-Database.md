@@ -149,7 +149,7 @@ AntiAliasing is for smoothing jagged edges in images and textures.
 |[2xESRGAN](https://mega.nz/#!vtgSWKQT!K7Asn2zKe4N70R2aV89KEMTKhH3aiyGAAiuQDJF09qs)|[victorca25](https://github.com/victorca25)|2||Pretrained model||4|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
 |[4xESRGAN](https://mega.nz/#!uhAVEaAA!qfwIQ44Ba3rXMAb2-M3aM3zFBCwzmyQ64IO_0O-csJE)|[victorca25](https://github.com/victorca25)|4||Pretrained model||8|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
 |[8xESRGAN](https://mega.nz/#!6kwQiCCS!v2uN8R44vVrlzmSqffGaCnzgogkPhhl67myJbuG45SA)|[victorca25](https://github.com/victorca25)|8||Pretrained model||16|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
-|[16xESRGAN](https://mega.nz/#!btwEXAoI!nNxWI89OdQCEkcRoPEFwj6GoFN8uzZyZFaCn1wbhzKY)|[victorca25](https://github.com/victorca25)|8||Pretrained model||16|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
+|[16xESRGAN](https://mega.nz/#!btwEXAoI!nNxWI89OdQCEkcRoPEFwj6GoFN8uzZyZFaCn1wbhzKY)|[victorca25](https://github.com/victorca25)|16||Pretrained model||16|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
 
 ### Description
 These models were transformed from the original RRDB_ESRGAN_x4.pth model into the other scales, in order to be used as pretrained models for new models in those scales. 
