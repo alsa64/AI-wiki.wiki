@@ -57,9 +57,9 @@ As an example, for the default model it would be: `python test.py models/RRDB_ES
 # Tips when using ESRGAN
 
 1. When upscaling **compressed textures** use a 1x decompression model for the format first and or downscale them first by at least 50% with `nearest neighbor` or `box` filtering first, before upscaling them in ESRGAN.
-2. ESRGAN runs **much** faster on Nvidia GPUs, you can compile pytorch youself for AMD GPUs but at the moment that is quite difficult to do.
+2. ESRGAN runs **much** faster on Nvidia GPUs, you can compile pytorch yourself for AMD GPUs but at the moment that is quite difficult to do.
 3. If you **run out of VRAM**, use **Deorder’s scripts**, which will split the texture in smaller parts first.
-4. If you have textures in subfolders, use Deorder’s scripts, they fully support subfolders.
+4. If you have textures in sub-folders, use Deorder’s scripts, they fully support sub-folders.
 5. If your textures contain an alpha channel (transparency), use Deorder’s scripts, split and recombine the color and alpha channels.
 6. Try out different models. On our GitHub you will find a lot of different Models, that we trained our self.
 7. If you are still not happy with the results despite having tried out different models, consider training your own and sharing it with us later.
