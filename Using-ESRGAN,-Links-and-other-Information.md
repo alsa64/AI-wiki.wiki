@@ -22,6 +22,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 ### [Image Enhancement Utility (IEU)](https://github.com/ptrsuder/IEU.Winforms)
 
 - The successor of [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge)
+- It is still somewhat experimental, so please report any bugs and issues you have to Honh on Discord, or ptrsuder on GitHub
 - **Windows only** for now. (Linux support is being worked on by the author, but not public *yet*)
 - Has a **lot of advanced options** available without the need to write any scripts.
 - It has all the features of CUM, but also quite a few new ones, including:
