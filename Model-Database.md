@@ -31,12 +31,14 @@ Unholy02 and Unholy03 were created by interpolating a whole bunch of models abou
 WaifuGAN v3 is Dinjerr's third attempt at training from a mostly anime dataset sourced from image boards and is intended for upscaling CG-painted anime with variable outlines. Only PNGs were used, mainly with brush strokes and gradients. Texturised images avoided as much as possible. If too generative, tone down by interpolating with a softer model.
 
 ## Upscaling - Realistic (photos, prerendered 3D, etc)
+
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[4xBox](https://drive.google.com/file/d/1KToK9mOz05wgxeMaWj9XFLOE4cnvo40D/view?usp=sharing)|buildist|4|GPLv3|Realstic|390,000|8|192|268|11,577|Flickr2K+Div2K+OST|PSNR model from same data|
+|[Box](https://drive.google.com/file/d/1KToK9mOz05wgxeMaWj9XFLOE4cnvo40D/view?usp=sharing)|buildist|4|GPLv3|Realstic|390,000|8|192|268|11,577|Flickr2K+Div2K+OST|PSNR model from same data|
 
 ### Description
-4xBox was meant to be an improvement on the RRDB_ESRGAN_x4 model ([comparison](https://imgsli.com/NDEwMw)). It's also trained on photos, but with a much larger dataset which was downscaled with linear interpolation (box filter) instead of bicubic.
+
+Box was meant to be an improvement on the RRDB_ESRGAN_x4 model ([comparison](https://imgsli.com/NDEwMw)). It's also trained on photos, but with a much larger dataset which was downscaled with linear interpolation (box filter) instead of bicubic.
 
 ## Upscaling - Characters and Faces 
 
@@ -142,7 +144,8 @@ The DeSharpen model was made for rare particular cases when the image was destro
 
 AntiAliasing is for smoothing jagged edges in images and textures.
 
-## Pretrained models for different scales
+## Pretrained models for different scales:
+
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[1xESRGAN](https://mega.nz/#!D940CAKR!-BAx7tSj1CgeopGkaMW31VuPsC3hvNBL35TEVAj4LIo)|[victorca25](https://github.com/victorca25)|1||Pretrained model||1|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
