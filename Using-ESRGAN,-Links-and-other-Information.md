@@ -1,17 +1,15 @@
-# Using ESRGAN to upscale images
-
-## Introduction
+# Introduction
 
 Now that you have installed ESRGAN you can upscale images. There are a few different ways of using ESRGAN. Below I will document the official one. This should work for everyone, but there are a few different applications designed to make the life of the users easier as well as to prevent common pitfalls of using ESRGAN.
 
-## Things you need to know before you use ESRGAN
+# Things you need to know before you use ESRGAN
 
 - ESRGAN supports only RGB images, that means it will remove alpha / transparency channels if present and it won't work with grayscale images.
 - ESRGAN is limited by the amount of VRAM you have.
 
 **But** there are ways around both. At the time of writing this there are 3 popular tools used by a lot of us to solve this:
 
-### [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge)
+## [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge)
 
 - **Windows only**.
 - **Easy** to use **GUI** which makes it easy to use for users who don't love CLI yet :P .
@@ -19,7 +17,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 - [PrincessPotato / Kartoffel made a Guide for it that includes installation instructions for ESRGAN](https://www.youtube.com/watch?v=fWQGRN5CiA0)
 - The **download** is under [IEU Releases](https://github.com/ptrsuder/crop-upscale-merge/releases)
 
-### [Image Enhancement Utility (IEU)](https://github.com/ptrsuder/IEU.Winforms)
+## [Image Enhancement Utility (IEU)](https://github.com/ptrsuder/IEU.Winforms)
 
 - The successor of [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge)
 - It is still somewhat experimental, so please report any bugs and issues you have to Honh on Discord, or ptrsuder on GitHub
@@ -32,7 +30,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
   - It can now interpolate models right in the UI
 - The **Download** is under [CUM Releases](https://github.com/ptrsuder/IEU.Winforms/releases).
 
-### [Deorder's scripts (CTP)](https://github.com/deorder/texture-upscaler)
+## [Deorder's scripts (CTP)](https://github.com/deorder/texture-upscaler)
 
 - They require **Bash** and [imagemagick](https://imagemagick.org/index.php), both of which are available for **Windows, Linux and MacOS**, on Windows you can use [git bash](https://git-scm.com/downloads), [msys2](https://www.msys2.org/) or [Cygwin](https://cygwin.com/). There are others, but those are the main options.
 - They run from a bash terminal. That makes them harder to use for many people who never used a CLI (command line interface) tool, but allow for an incredible automation potential.
@@ -41,7 +39,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 - **Don’t use [WSL (Windows Subsystem for Linux)](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux)** if you run ESRGAN on a **NVIDIA** GPU since WSL **doesn’t support GPU acceleration**, which makes it unable to run ESRGAN in CUDA mode.
 - The scripts follow UNIX philosophy, each script has one function, that way you can script basically anything you want thanks to the power of bash.
 
-## Use ESRGAN The official Way (just ESRGAN, no other tool)
+# Use ESRGAN The official Way (just ESRGAN, no other tool)
 
 1. Put the pictures or textures you want to upscale into the `LR` folder.
 2. If you want to use a model with a scale other than 4, you need to edit the test.py file. Just open it with your text editor and change the scale to the one from your model. The scale of each model is documented on our wiki. If you want to run an artifact removal model, like my jpg model for example change `scale=4` to `scale=1`.
@@ -56,7 +54,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 As an example, for the default model it would be: `python test.py models/RRDB_ESRGAN_x4.pth`
 6. That was it, the results will be in the `results` folder.
 
-## Tips when using ESRGAN
+# Tips when using ESRGAN
 
 1. When upscaling **compressed textures** use a 1x decompression model for the format first and or downscale them first by at least 50% with `nearest neighbor` or `box` filtering first, before upscaling them in ESRGAN.
 2. ESRGAN runs **much** faster on Nvidia GPUs, you can compile pytorch youself for AMD GPUs but at the moment that is quite difficult to do.
@@ -66,7 +64,7 @@ As an example, for the default model it would be: `python test.py models/RRDB_ES
 6. Try out different models. On our GitHub you will find a lot of different Models, that we trained our self.
 7. If you are still not happy with the results despite having tried out different models, consider training your own and sharing it with us later.
 
-## Additional Information
+# Additional Information
 
 - Consider Linux:
   - Especially if you are on Windows, to get a noticable speed boost, almost all Neural Networks including ESRGAN / BasicSR were made with Linux in mind. The speed boost is especially noticable when training and / or when using Deorder's scripts.
