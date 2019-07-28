@@ -7,7 +7,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 
 **But** there are ways around both. At the time of writing this there are 3 popular tools used by a lot of us to solve this:
 
-## [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge)
+## [Honh's / Ptrsuder's CUM (Crop-Upscale-Merge)](https://github.com/ptrsuder/crop-upscale-merge)
 
 - **Windows only**
 - **Easy** to use **GUI** which makes it easy to use for users who don't love CLI yet
@@ -15,10 +15,9 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 - [PrincessPotato / Kartoffel made a Guide for it that includes installation instructions for ESRGAN](https://www.youtube.com/watch?v=fWQGRN5CiA0)
 - The **download** is under [CUM Releases](https://github.com/ptrsuder/crop-upscale-merge/releases)
 
-## [Image Enhancement Utility (IEU)](https://github.com/ptrsuder/IEU.Winforms)
+## [Honh's / Ptrsuder's IEU (Image Enhancement Utility)](https://github.com/ptrsuder/IEU.Winforms)
 
-- The successor of [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge)
-- It is still somewhat experimental, so please report any bugs and issues you have to Honh on Discord, or ptrsuder on GitHub
+- The successor of [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge). It is still somewhat experimental, so please report any bugs and issues you have to Honh on Discord, or ptrsuder on GitHub, as soon as there are no more issues that didn't exist in [CUM](https://github.com/ptrsuder/crop-upscale-merge), [CUM](https://github.com/ptrsuder/crop-upscale-merge) will be removed
 - **Windows only** for now. (Linux support is being worked on by the author, but not public *yet*)
 - Has a **lot of advanced options** available without the need to write any scripts
 - It has all the features of CUM, but also quite a few new ones, including:
