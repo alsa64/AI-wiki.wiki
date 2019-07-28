@@ -17,6 +17,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 - **Easy** to use **GUI** which makes it easy to use for users who don't love CLI yet :P .
 - Image splitting works completely different compared to Deorder's scripts.
 - [PrincessPotato / Kartoffel made a Guide for it that includes installation instructions for ESRGAN](https://www.youtube.com/watch?v=fWQGRN5CiA0)
+- The **download** is under [IEU Releases](https://github.com/ptrsuder/crop-upscale-merge/releases)
 
 ### [Image Enhancement Utility (IEU)](https://github.com/ptrsuder/IEU.Winforms)
 
@@ -28,6 +29,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
   - It can use a different model for the alpha channel.
   - It can upscale each channel separately (Red, Green, Blue and Alpha).
   - It can now interpolate models right in the UI
+- The **Download** is under [CUM Releases](https://github.com/ptrsuder/IEU.Winforms/releases).
 
 ### [Deorder's scripts (CTP)](https://github.com/deorder/texture-upscaler)
 
