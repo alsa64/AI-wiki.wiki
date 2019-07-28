@@ -1,5 +1,3 @@
-# Introduction
-
 Now that you have installed ESRGAN you can upscale images. There are a few different ways of using ESRGAN. Below I will document the official one. This should work for everyone, but there are a few different applications designed to make the life of the users easier as well as to prevent common pitfalls of using ESRGAN.
 
 # Things you need to know before you use ESRGAN
