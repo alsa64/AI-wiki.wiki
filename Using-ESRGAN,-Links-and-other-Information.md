@@ -40,7 +40,7 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 - **Don’t use [WSL (Windows Subsystem for Linux)](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux)** if you run ESRGAN on a **NVIDIA** GPU since WSL **doesn’t support GPU acceleration**, which makes it unable to run ESRGAN in CUDA mode.
 - The scripts follow UNIX philosophy, each script has one function, that way you can script basically anything you want thanks to the power of bash.
 
-## The official Way (just ESRGAN, no other tool)
+## Use ESRGAN The official Way (just ESRGAN, no other tool)
 
 1. Put the pictures or textures you want to upscale into the `LR` folder.
 2. If you want to use a model with a scale other than 4, you need to edit the test.py file. Just open it with your text editor and change the scale to the one from your model. The scale of each model is documented on our wiki. If you want to run an artifact removal model, like my jpg model for example change `scale=4` to `scale=1`.
@@ -48,11 +48,9 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
     - For Windows Shift right click in your `esrgan` folder and select `Open PowerShell window here`. For some users it might say `Command Line` instead, if that is the case for you click on that and procced.
     - For Linux / MacOS users the process is similar. File managers like Nautilus for example allow you to open a terminal in a folder. If that isn't an option for you can can also navigate using commands. `cd` allows you to navigate and `pwd` shows you the current folder. `cd ..` goes one directory down (for example from `/home/combi/code/git/ctp` to `/home/combi/code/git`). Use `cd /path/to/whatever` to navigate to absolute (full) paths or `cd some-foder-in-the-current-folder` to navigate to a folder in the current open folder. (`pwd` = print working directory; cd = change directory) If you want to find out more about a command you can just type `man the command-you-want-to-know-about` or use the internet.
 4. Enter:
-
     ```bash
     python test.py models/${theModelYouWantToUse}
     ```
-
 5. Don't enter `${theModelYouWantToUse}` Instead replace that with the name of a model of course.
 As an example, for the default model it would be: `python test.py models/RRDB_ESRGAN_x4.pth`
 6. That was it, the results will be in the `results` folder.
