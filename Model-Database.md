@@ -1,14 +1,14 @@
 # ESRGAN Models
 
-## Upscaling - Drawings 
+## Upscaling - Drawings
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4||Manga|?|4|?|?|100|Manga109|RRDB_PSNR_x4|
 |[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4||Manga|125,000|8|128|?|3393|Falcon Fanart|RRDB_PSNR_x4|
-|[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4||Comic / Drawings|115,000|8|128|592|1548|Custom (Spiderman)|none|
+|[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4||Comic / Drawings|115,000|8|128|592|1548|Custom (Spider-Man)|none|
 |[ad_test_tf](https://www41.zippyshare.com/v/PVqPgXNB/file.html)|PRAGMA|4||Cartoon / Netflix|5,000|16|128|?|30000|Custom (American Dad)|PSNRx4|
-|[De-Toon](https://drive.google.com/open?id=1uJvdx3g3GEY0VxMnHb0ItBvoc6pmGvuH)|LyonHrt|4||Toon Shading / Sprite|225,000|8|128|525|7,117|Custom Toon-style photos|RRDB_PSNR_x4|
+|[De-Toon](https://drive.google.com/open?id=1uJvdx3g3GEY0VxMnHb0ItBvoc6pmGvuH)|LyonHrt|4||Toon Shading / Sprite|225,000|8|128|525|7,117|Custom Cartoon-style photos|RRDB_PSNR_x4|
 |[Unholy02](https://1drv.ms/u/s!Aip-EMByJHY20lUFCoOjzd5qxjUm)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30000|2|128|?|173|CG-Painted Anime|Manga109v2|
@@ -67,6 +67,7 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 |[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90,000|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
 |[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80,000|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
 |[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90,000|8|128|470|1,523|custom de-dithered xbrz|xbrz|
+|[Fatality](https://de-next.owncube.com/index.php/s/gPjswdm6gCegQdz)|twittman|4||(dithered) spirites|265K|10|128|160|19.7K|?|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|
 
 ### Description
 
@@ -175,15 +176,17 @@ The model was trained on pairs of diffuse textures and normal maps.
 
 ## License:
 
-[GNU GLPv3](https://github.com/alsa64/AI-wiki/blob/master/LICENSE):
-- You can't sell the model under that license
-- If you modify, interpolate or use the model as a pretrained model for your own model and share results of your resulting model, it will have to be under the same license, meaning that you can't sell it.
-- You have to state that you used the model and its author for your results.
-- You have to state any changes you made to the model.
-- There are other points, but those are the main ones.
+- [GNU GLPv3](https://github.com/alsa64/AI-wiki/blob/master/LICENSE):
+  - You can't sell the model under that license
+  - If you modify, interpolate or use the model as a pretrained model for your own model and share results of your resulting model, it will have to be under the same license, meaning that you can't sell it.
+  - You have to state that you used the model and its author for your results.
+  - You have to state any changes you made to the model.
+  - There are other points, but those are the main ones.
 
 In addition to that all models by:
-- alsa/alsa64 
+
+- alsa/alsa64
 
 have the following additional restriction:
+
 - You can't sell results generated with a model using that license.
