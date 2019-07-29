@@ -38,10 +38,16 @@ Lady0101 was trained on digital paintings of ladies (mostly). Strong anti-stairc
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Box](https://drive.google.com/file/d/1KToK9mOz05wgxeMaWj9XFLOE4cnvo40D/view?usp=sharing)|buildist|4|GPLv3|Realstic|390,000|8|192|268|11,577|Flickr2K+Div2K+OST|PSNR model from same data|
+|[Ground](https://drive.google.com/file/d/1dGmhHUPmb3lO9buX_Bt2nq97Nk5MCTb4/view)|ZaphodBreeblebox|4||Ground Textures|305,000|?|128|?|?|Custom (Ground textures Google)|?|
+|[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|GNU GPLv3|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 
 ### Description
 
 Box was meant to be an improvement on the RRDB_ESRGAN_x4 model ([comparison](https://imgsli.com/NDEwMw)). It's also trained on photos, but with a much larger dataset which was downscaled with linear interpolation (box filter) instead of bicubic.
+
+The Ground model was trained on various pictures of **stones, dirt and grass** using Google's image search.
+
+The Misc model is trained on various pictures shoot by myself, including **bricks, stone, dirt, grass, plants, wook, bark, metal** and a few others.
 
 ## Upscaling - Characters and Faces 
 
@@ -62,8 +68,6 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Map](https://drive.google.com/open?id=1xPzqzTG5L6y5I0U3W0oQjexwGF5zfG32)|LyonHrt|4||Map / Old Paper with text|120,000|8|192|361|2311|Custom(Scans)|none|
 |[Forest](https://drive.google.com/open?id=12fR-pWw6YL2ZbS6EDvrAeOVoQHWkWl5L)|LyonHrt|4||Wood / Leaves|160,000|8|192|590|2.2K|Custom(?)|none|
-|[Ground](https://drive.google.com/file/d/1dGmhHUPmb3lO9buX_Bt2nq97Nk5MCTb4/view)|ZaphodBreeblebox|4||Ground Textures|305,000|?|128|?|?|Custom (Ground textures Google)|?|
-|[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|GNU GPLv3|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 |[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|GNU GPLv3|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 |[Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4||Wood|75,000|?|?|?|?|?|?|
 |[Skyrim Diffuse](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4||Skyrim Difuse Textures|105,000|?|128|?|?|Skyrim Diffuse Textures|?|
@@ -77,10 +81,6 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 The map model was trained on **maps, old documents, papers and various styles of typefaces/fonts**. Based on a dataset contributed by alsa64. [Sample](https://imgsli.com/MzMwNw)
 
 The Forest model is focused on **trees, leaves, bark and stone** can be used for double upscaling for even more detail. [Sample](https://imgsli.com/MzI2Nw)
-
-The Ground model was trained on various pictures of **stones, dirt and grass** using Google's image search.
-
-The Misc model is trained on various pictures shoot by myself, including **bricks, stone, dirt, grass, plants, wook, bark, metal** and a few others.
 
 The Armory model was trained with **modded textures form Skyrim**, including **Clothing, Armor and Weapons**. (**Leather, Canvas and Metal** should all work - maybe too sharp so interpolate)
 
