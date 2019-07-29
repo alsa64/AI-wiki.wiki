@@ -12,6 +12,7 @@
 |[Unholy02](https://1drv.ms/u/s!Aip-EMByJHY20lUFCoOjzd5qxjUm)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30000|2|128|?|173|CG-Painted Anime|Manga109v2|
+|[Lady0101](https://1drv.ms/u/s!Aip-EMByJHY20xsc9EvnxVZ50Ja7)|DinJerr|4||Anime|208K|?|?|?|~7K|CG-Painted Anime|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|
 
 ### Description
 
@@ -29,6 +30,8 @@ De-Toon, is a model that does the opposite of tooning an image. It takes toon st
 Unholy02 and Unholy03 were created by interpolating a whole bunch of models about 30 times, mainly with the Dinjerr's own WaifuGAN model and RRDB_esrgan. It's intended for upscaling CG-painted anime images with light outlines and produces sharper, cleaner, and more aggressive results than manga109, but may produce unnecessary outlines or details when faced with noise, so be wary of jpegs.
 
 WaifuGAN v3 is Dinjerr's third attempt at training from a mostly anime dataset sourced from image boards and is intended for upscaling CG-painted anime with variable outlines. Only PNGs were used, mainly with brush strokes and gradients. Texturised images avoided as much as possible. If too generative, tone down by interpolating with a softer model.
+
+Lady0101 was trained on digital paintings of ladies (mostly). Strong anti-staircasing, mediocre undithering and slight blending. It is meant to be used to upscale pixel art/paintings and transform it into digital painting style.
 
 ## Upscaling - Realistic (photos, prerendered 3D, etc)
 
@@ -84,6 +87,8 @@ The Armory model was trained with **modded textures form Skyrim**, including **C
 The wood model was trained for Skyrim by Laeris.
 
 The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommend to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model, look in [Deorder's Skyrim Model Google Drive](https://drive.google.com/drive/folders/1m1sgHiSZkmI4NbiXeBEZasf94WPqEsNF) for an already interpolated version.
+
+Fatality is meant to be used for upscaling medium resolution Sprites, dithered or undithered, it can also upscale manga/anime and gameboy camera images.
 
 ## Normal Map Upscaling
 
