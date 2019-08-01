@@ -5,27 +5,21 @@ Now that you have installed ESRGAN you can upscale images. There are a few diffe
 - ESRGAN supports only RGB images, that means it will remove alpha / transparency channels if present and it won't work with grayscale images.
 - ESRGAN is limited by the amount of VRAM you have.
 
-**But** there are ways around both. At the time of writing this there are 3 popular tools used by a lot of us to solve this:
-
-## [Honh's / Ptrsuder's CUM (Crop-Upscale-Merge)](https://github.com/ptrsuder/crop-upscale-merge)
-
-- **Windows only**
-- **Easy** to use **GUI** which makes it easy to use for users who don't love CLI yet
-- Image splitting works completely different compared to Deorder's scripts
-- [PrincessPotato / Kartoffel made a Guide for it that includes installation instructions for ESRGAN](https://www.youtube.com/watch?v=fWQGRN5CiA0)
-- The **download** is under [CUM Releases](https://github.com/ptrsuder/crop-upscale-merge/releases)
+**But** there are ways around both. At the time of writing this there are some popular tools used by a lot of us to solve this:
 
 ## [Honh's / Ptrsuder's IEU (Image Enhancement Utility)](https://github.com/ptrsuder/IEU.Winforms)
 
-- The successor of [Crop-Upscale-Merge (CUM)](https://github.com/ptrsuder/crop-upscale-merge). It is still somewhat experimental, so please report any bugs and issues you have to Honh on Discord, or ptrsuder on GitHub, as soon as there are no more issues that didn't exist in [CUM](https://github.com/ptrsuder/crop-upscale-merge), [CUM](https://github.com/ptrsuder/crop-upscale-merge) will be removed
+- **Easy** to use **GUI** which makes it easy to use for users who don't love CLI yet
+- Image splitting works completely different compared to Deorder's scripts
 - **Windows only** for now. (Linux support is being worked on by the author, but not public *yet*)
 - Has a **lot of advanced options** available without the need to write any scripts
-- It has all the features of CUM, but also quite a few new ones, including:
-  - It can upscale seamless textures (landscape textures for example)
+- Some new unique features:
+  - It can upscale seamless(tiled) textures (landscape textures for example)
   - It can use a different model for the alpha channel
   - It can upscale each channel separately (Red, Green, Blue and Alpha)
   - It can now interpolate models right in the UI
-- The **Download** is under [IEU Releases](https://github.com/ptrsuder/IEU.Winforms/releases)
+- It is still somewhat experimental, so please report any bugs and issues you have to Honh on Discord, or on GitHub repository
+- The **Download** is under [IEU.Winforms Releases](https://github.com/ptrsuder/IEU.Winforms/releases)
 
 ## [Deorder's scripts (CTP)](https://github.com/deorder/texture-upscaler)
 
