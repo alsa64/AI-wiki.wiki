@@ -92,7 +92,7 @@ The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures.
 
 Fatality is meant to be used for upscaling medium resolution Sprites, dithered or undithered, it can also upscale manga/anime and gameboy camera images.
 
-Rebout is trained to give detail to character models, with faces and hands improved. Based on the snk game kof94 rebout, although best for snk style games, does work on a variety of sprites. Also included is a interpolated, that may provide a cleaner upscale for certain sprites.
+Rebout is trained to give detail to character models, with faces and hands improved. Based on the snk game kof94 rebout, although best for snk style games, does work on a variety of sprites. Also included is a interpolated version that may provide a cleaner upscale for certain sprites.
 
 ## Normal Map Upscaling
 
