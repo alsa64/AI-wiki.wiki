@@ -5,13 +5,13 @@
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4||Manga|?|4|?|?|100|Manga109|RRDB_PSNR_x4|
-|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4||Manga|125,000|8|128|?|3393|Falcon Fanart|RRDB_PSNR_x4|
-|[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4||Comic / Drawings|115,000|8|128|592|1548|Custom (Spider-Man)|none|
-|[ad_test_tf](https://www41.zippyshare.com/v/PVqPgXNB/file.html)|PRAGMA|4||Cartoon / Netflix|5,000|16|128|?|30000|Custom (American Dad)|PSNRx4|
-|[De-Toon](https://drive.google.com/open?id=1uJvdx3g3GEY0VxMnHb0ItBvoc6pmGvuH)|LyonHrt|4||Toon Shading / Sprite|225,000|8|128|525|7,117|Custom Cartoon-style photos|RRDB_PSNR_x4|
+|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4||Manga|125,000|8|128|?|3.393K|Falcon Fanart|RRDB_PSNR_x4|
+|[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4||Comic / Drawings|115K|8|128|592|1548|Custom (Spider-Man)|none|
+|[ad_test_tf](https://www41.zippyshare.com/v/PVqPgXNB/file.html)|PRAGMA|4||Cartoon / Netflix|5,000|16|128|?|30K|Custom (American Dad)|PSNRx4|
+|[De-Toon](https://drive.google.com/open?id=1uJvdx3g3GEY0VxMnHb0ItBvoc6pmGvuH)|LyonHrt|4||Toon Shading / Sprite|225K|8|128|525|7.117K|Custom Cartoon-style photos|RRDB_PSNR_x4|
 |[Unholy02](https://1drv.ms/u/s!Aip-EMByJHY20lUFCoOjzd5qxjUm)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
-|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30000|2|128|?|173|CG-Painted Anime|Manga109v2|
+|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30K|2|128|?|173|CG-Painted Anime|Manga109v2|
 |[Lady0101](https://1drv.ms/u/s!Aip-EMByJHY20xsc9EvnxVZ50Ja7)|DinJerr|4||Anime|208K|?|?|?|~7K|CG-Painted Anime|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|
 
 Manga109Attempt is slightly blurry, but performs well as a general upscaler as LyonHrt said: 
@@ -35,9 +35,9 @@ Lady0101 was trained on digital paintings of ladies (mostly). Strong anti-stairc
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Box](https://drive.google.com/file/d/1KToK9mOz05wgxeMaWj9XFLOE4cnvo40D/view?usp=sharing)|buildist|4|GPLv3|Realstic|390,000|8|192|268|11,577|Flickr2K+Div2K+OST|PSNR model from same data|
-|[Ground](https://drive.google.com/file/d/1dGmhHUPmb3lO9buX_Bt2nq97Nk5MCTb4/view)|ZaphodBreeblebox|4||Ground Textures|305,000|?|128|?|?|Custom (Ground textures Google)|?|
-|[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|GNU GPLv3|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
+|[Box](https://drive.google.com/file/d/1KToK9mOz05wgxeMaWj9XFLOE4cnvo40D/view?usp=sharing)|buildist|4|GPLv3|Realstic|390K|8|192|268|11,577|Flickr2K+Div2K+OST|PSNR model from same data|
+|[Ground](https://drive.google.com/file/d/1dGmhHUPmb3lO9buX_Bt2nq97Nk5MCTb4/view)|ZaphodBreeblebox|4||Ground Textures|305K|?|128|?|?|Custom (Ground textures Google)|?|
+|[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|GNU GPLv3|Surface Textures|220K|32|128|338|20.797K|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 
 Box was meant to be an improvement on the RRDB_ESRGAN_x4 model ([comparison](https://imgsli.com/NDEwMw)). It's also trained on photos, but with a much larger dataset which was downscaled with linear interpolation (box filter) instead of bicubic.
 
@@ -51,7 +51,7 @@ The Misc model is trained on various pictures shoot by myself, including **brick
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Trixie](https://drive.google.com/file/d/1HIBRKFs7s-XhpN1p7rwAWcMTHwFRqn3n/view)|LyonHrt|4||Star Wars|275K|8|192|87|19,814|?|None|
 |[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4||Face De-blur|275K|8|192|455|4,157|Custom (Faces)|RRDB_PSNR_x4|
-|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|Twittman|4||Face Upscaling|250K|10|128|967|3,765|Custom (Faces)|[4xESRGAN](https://mega.nz/#!uhAVEaAA!qfwIQ44Ba3rXMAb2-M3aM3zFBCwzmyQ64IO_0O-csJE)|
+|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|Twittman|4||Face Upscaling|250K|10|128|967|3.765K|Custom (Faces)|[4xESRGAN](https://mega.nz/#!uhAVEaAA!qfwIQ44Ba3rXMAb2-M3aM3zFBCwzmyQ64IO_0O-csJE)|
 
 Trixie was made to bring balance to the force... Also to upscale **character textures for star wars games**, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good upscale for **face textures for general purpose as well as basic star wars** textures.
 
@@ -62,8 +62,8 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90K|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
-|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90K|8|128|470|1,523|custom de-dithered xbrz|xbrz|
-|[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80K|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
+|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90K|8|128|470|1.523K|custom de-dithered xbrz|xbrz|
+|[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80K|8|128|599|1.070K|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
 |[Fatality](https://de-next.owncube.com/index.php/s/gPjswdm6gCegQdz)|twittman|4||(dithered) spirites|265K|10|128|160|19.7K|?|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|
 |[Rebout](https://cloud.owncube.com/s/24ayg3cmpW3zNza)|LyonHrt|4||Character Sprites|325K|8|128|106|23,808|Custom prepared sprites from kof 94 rebout|Detoon|
 
@@ -98,8 +98,8 @@ Fallout 4 weapons was trained using Fallout 4's official hd armor/weapon texture
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Normal Maps](https://mega.nz/#!Sq52DIQD!v01R93hb8Je0_8aaXLiZwKzOslDv7-FEri5_FW7H-Pw)|alsa64|4|GNU GPLv3|Normal Maps|36,000|27|128|?|?|Custom (Normal Maps)|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|
-|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|Deorder|4||Skyrim Normal Maps|145,000|?|128|?|?|Skyrim Normal Maps|?|
+|[Normal Maps](https://mega.nz/#!Sq52DIQD!v01R93hb8Je0_8aaXLiZwKzOslDv7-FEri5_FW7H-Pw)|alsa64|4|GNU GPLv3|Normal Maps|36K|27|128|?|?|Custom (Normal Maps)|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|
+|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|Deorder|4||Skyrim Normal Maps|145K|?|128|?|?|Skyrim Normal Maps|?|
 
 The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normal maps.
 
@@ -117,20 +117,20 @@ Trained to upscale grayscale images, like specular or alpha etc.
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|alsa64|1|GNU GPLv3|BC1 Compression|100,000|2|128|111|1,800|Custom (Photos)|Failed Attempts|
-|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)|alsa64|1|GNU GPLv3|BC1 Compression|260,850|2|128|106|4,7K|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
-|[BC1 take 3 Noise Aggressive](https://mega.nz/#!qjYGXahZ!_y98olCWVgRXFZkApNv2Pfm7SrLGm4oC-_gEC7UYZAo)|alsa64|1|GNU GPLv3|BC1 Compression|400,000|2|128|26|28,985|Custom (just about everything)|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)
-|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|alsa64|1|GNU GPLv3|JPG compressed Images|178,178|2|128|52|6230|Custom (Photos / Manga)|[JPG (20-40%)](https://mega.nz/#!OzpFHYAD!0swA_J18bSygyVgMHac3P4kkBx6ZYUHNnL9qXhiu-9I)|
-|[JPG (20-40%)](https://mega.nz/#!OzpFHYAD!0swA_J18bSygyVgMHac3P4kkBx6ZYUHNnL9qXhiu-9I)|alsa64|1|GNU GPLv3|JPG compressed Images|140,798|2|128|42|6230|Custom (Photos / Manga)|[JPG (40-60%)](https://mega.nz/#!Kr5Q1C7C!yq4910SjvAyMS_40IhrOsShA21OXdP8rxfiMsEuYbW8)|
-|[JPG (40-60%)](https://mega.nz/#!Kr5Q1C7C!yq4910SjvAyMS_40IhrOsShA21OXdP8rxfiMsEuYbW8)|alsa64|1|GNU GPLv3|JPG compressed Images|100,000|2|128|31|~6.5K|Custom (Photos / Manga)|[JPG (60-80%)](https://mega.nz/#!6j4RRQBD!3CX7XN9ZEAeWR3aXBAsDRpxSfKbM8zR1N9GXgbP38Ig)|
-|[JPG (60-80%)](https://mega.nz/#!6j4RRQBD!3CX7XN9ZEAeWR3aXBAsDRpxSfKbM8zR1N9GXgbP38Ig)|alsa64|1|GNU GPLv3|JPG compressed Images|91,000|2|128|27|~6.5K|Custom (Photos / Manga)|[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|
-|[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|alsa64|1|GNU GPLv3|JPG compressed Images|162,000|2|128|51|~6.5K|Custom (Photos / Manga)|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|
-|[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1||JPG compressed Images|130,000|1|?|150|937|Custom (Manga)|Failed Attempts|
-|[Cinepak](https://de-next.owncube.com/index.php/s/wKjLmYsq7M5JAmx)|twittman|1||Cinepak, msvideo1 and Roq|200,000|1|128|21|~8K|Custom (Manga)|none|
-|[DeDither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|GNU GPLv3|Dithered Images|126,900|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
+|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|alsa64|1|GNU GPLv3|BC1 Compression|100K|2|128|111|1,8K|Custom (Photos)|Failed Attempts|
+|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)|alsa64|1|GNU GPLv3|BC1 Compression|261K|2|128|106|4,7K|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
+|[BC1 take 3 Noise Aggressive](https://mega.nz/#!qjYGXahZ!_y98olCWVgRXFZkApNv2Pfm7SrLGm4oC-_gEC7UYZAo)|alsa64|1|GNU GPLv3|BC1 Compression|400K|2|128|26|28,985|Custom (just about everything)|[BC1 take 2](https://mega.nz/#!r2hEAAAb!zdk-Ka6VCqVnKThtfJVYM0NnVBSUyeqsjYs-NgKjLkc)
+|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|alsa64|1|GNU GPLv3|JPG compressed Images|178K|2|128|52|6230|Custom (Photos / Manga)|[JPG (20-40%)](https://mega.nz/#!OzpFHYAD!0swA_J18bSygyVgMHac3P4kkBx6ZYUHNnL9qXhiu-9I)|
+|[JPG (20-40%)](https://mega.nz/#!OzpFHYAD!0swA_J18bSygyVgMHac3P4kkBx6ZYUHNnL9qXhiu-9I)|alsa64|1|GNU GPLv3|JPG compressed Images|141K|2|128|42|6230|Custom (Photos / Manga)|[JPG (40-60%)](https://mega.nz/#!Kr5Q1C7C!yq4910SjvAyMS_40IhrOsShA21OXdP8rxfiMsEuYbW8)|
+|[JPG (40-60%)](https://mega.nz/#!Kr5Q1C7C!yq4910SjvAyMS_40IhrOsShA21OXdP8rxfiMsEuYbW8)|alsa64|1|GNU GPLv3|JPG compressed Images|100K|2|128|31|~6.5K|Custom (Photos / Manga)|[JPG (60-80%)](https://mega.nz/#!6j4RRQBD!3CX7XN9ZEAeWR3aXBAsDRpxSfKbM8zR1N9GXgbP38Ig)|
+|[JPG (60-80%)](https://mega.nz/#!6j4RRQBD!3CX7XN9ZEAeWR3aXBAsDRpxSfKbM8zR1N9GXgbP38Ig)|alsa64|1|GNU GPLv3|JPG compressed Images|91K|2|128|27|~6.5K|Custom (Photos / Manga)|[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|
+|[JPG (80-100%)](https://mega.nz/#!2uxwRYYT!2KgAsRac70jqYYXyOvQ5HSd4ipoqC0WGB4Md2Su_OM8)|alsa64|1|GNU GPLv3|JPG compressed Images|162K|2|128|51|~6.5K|Custom (Photos / Manga)|[BC1 take 1](https://mega.nz/#!emAAQa6B!xItl6e7WIyq1ZbXXWtLaKn7M2it7j8Rx_-wvxDjWdQQ)|
+|[JPG PlusULTRA](https://de-next.owncube.com/index.php/s/jetoMQkKNLfRkYY)|twittman|1||JPG compressed Images|130K|1|?|150|937|Custom (Manga)|Failed Attempts|
+|[Cinepak](https://de-next.owncube.com/index.php/s/wKjLmYsq7M5JAmx)|twittman|1||Cinepak, msvideo1 and Roq|200K|1|128|21|~8K|Custom (Manga)|none|
+|[DeDither](https://mega.nz/#!2jA1lY4D!HIrqgTbJt2AyQ12vKXLaNqZXIPnQrG4TfCJ7wesiEz0)|alsa64|1|GNU GPLv3|Dithered Images|127K|2|128|53|4,700|Custom (Photos / Manga)|[JPG (0-20%)](https://mega.nz/#!7io2gSQR!UB9u2k51daixTgC2H0LdOWzNlkDyIDHwxBX4BVY2J3k)|
 |[dither_4x_flickr2k_esrgan, dither_4x_flickr2k_psnr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|buildist|4||Ordered dithering|280,000|16|128|?|2640, ~8k|Flickr2K, OST dithered with GIMP|none|
-|[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1||Oversharpened Images|310,000|1|128|48|~3K|Custom (?)|Failed Attempts|
-|[AntiAliasing](https://de-next.owncube.com/index.php/s/mmYCcK4H3rQQR5Y)|twittman|1||Images with pixelated edges|200,000|1|128|440|656|Custom (?)|none|
+|[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1||Oversharpened Images|310K|1|128|48|~3K|Custom (?)|Failed Attempts|
+|[AntiAliasing](https://de-next.owncube.com/index.php/s/mmYCcK4H3rQQR5Y)|twittman|1||Images with pixelated edges|200K|1|128|440|656|Custom (?)|none|
 
 Models to remove compression artifacts. 
 
@@ -166,7 +166,7 @@ More information can be found [here](https://github.com/victorca25/BasicSR/wiki/
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[normal generator](https://drive.google.com/file/d/1uksv1uyyZjQcU4567OrfU0w2NECcG8dY/view)|LyonHrt|1||Difuse to Normal|215,000|1|128|45|4,536|Custom (?)|none|
+|[normal generator](https://drive.google.com/file/d/1uksv1uyyZjQcU4567OrfU0w2NECcG8dY/view)|LyonHrt|1||Difuse to Normal|215K|1|128|45|4,536|Custom (?)|none|
 
 The model was trained on pairs of diffuse textures and normal maps.
 
