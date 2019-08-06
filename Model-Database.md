@@ -13,6 +13,7 @@
 |[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
 |[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30K|2|128|?|0.173K|CG-Painted Anime|Manga109v2|
 |[Lady0101](https://1drv.ms/u/s!Aip-EMByJHY20xsc9EvnxVZ50Ja7)|DinJerr|4||Anime|208K|?|?|?|~7K|CG-Painted Anime|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|
+|[Crazy Person](https://mega.nz/#!dg4UzaCJ!dFQ0RdoeCWOypoaf2MGwCru1afArBB0yuYFDFRCfJ74)|Klexos|4||Digital Cartoon|1.06M|15|128|96.275|0.25K - 2.5K|Digital Cartoon Images|RRDB_PSNR_x4|
 
 Manga109Attempt is slightly blurry, but performs well as a general upscaler.
 
