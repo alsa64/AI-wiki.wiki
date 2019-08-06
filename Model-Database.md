@@ -14,8 +14,6 @@
 |[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30000|2|128|?|173|CG-Painted Anime|Manga109v2|
 |[Lady0101](https://1drv.ms/u/s!Aip-EMByJHY20xsc9EvnxVZ50Ja7)|DinJerr|4||Anime|208K|?|?|?|~7K|CG-Painted Anime|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|
 
-### Description
-
 Manga109Attempt is slightly blurry, but performs well as a general upscaler as LyonHrt said: 
 > "I think it just has the right balance, a bit of paper grain some realism and bold colors it’s the closest your going to get to all purpose"
 
@@ -41,8 +39,6 @@ Lady0101 was trained on digital paintings of ladies (mostly). Strong anti-stairc
 |[Ground](https://drive.google.com/file/d/1dGmhHUPmb3lO9buX_Bt2nq97Nk5MCTb4/view)|ZaphodBreeblebox|4||Ground Textures|305,000|?|128|?|?|Custom (Ground textures Google)|?|
 |[Misc](https://mega.nz/#!KmpAXaJb!MoWN4XArM9n1xZEyeyS9Tt9yQkYcDvbZIszHTNzfZlo)|alsa64|4|GNU GPLv3|Surface Textures|220,000|32|128|338|20,797|Custom (Photos)|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
 
-### Description
-
 Box was meant to be an improvement on the RRDB_ESRGAN_x4 model ([comparison](https://imgsli.com/NDEwMw)). It's also trained on photos, but with a much larger dataset which was downscaled with linear interpolation (box filter) instead of bicubic.
 
 The Ground model was trained on various pictures of **stones, dirt and grass** using Google's image search.
@@ -57,10 +53,23 @@ The Misc model is trained on various pictures shoot by myself, including **brick
 |[Face Focus](https://drive.google.com/open?id=19ICMKNuS4PbhmtA7Be9lUE6v8NHDDEzP)|LyonHrt|4||Face De-blur|275K|8|192|455|4,157|Custom (Faces)|RRDB_PSNR_x4|
 |[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|Twittman|4||Face Upscaling|250K|10|128|967|3,765|Custom (Faces)|[4xESRGAN](https://mega.nz/#!uhAVEaAA!qfwIQ44Ba3rXMAb2-M3aM3zFBCwzmyQ64IO_0O-csJE)|
 
-### Description
 Trixie was made to bring balance to the force... Also to upscale **character textures for star wars games**, including the heroes, rebels, sith and imperial. Plus a few main aliens...Why called trixie? Because jar jars big adventure would be too long of a name...This also provides good upscale for **face textures for general purpose as well as basic star wars** textures.
 
 The Face Focus modes was designed for **slightly out of focus / blurred images of faces**. It is aimed at **faces** / **hair**, but it can help to **improve other out of focused images too** as always just try it.
+
+## Upscaling - Pixel Art
+
+|Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
+|----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
+|[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90K|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
+|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90K|8|128|470|1,523|custom de-dithered xbrz|xbrz|
+|[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80K|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
+|[Fatality](https://de-next.owncube.com/index.php/s/gPjswdm6gCegQdz)|twittman|4||(dithered) spirites|265K|10|128|160|19.7K|?|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|
+|[Rebout](https://cloud.owncube.com/s/24ayg3cmpW3zNza)|LyonHrt|4||Character Sprites|325K|8|128|106|23,808|Custom prepared sprites from kof 94 rebout|Detoon|
+
+Fatality is meant to be used for upscaling medium resolution Sprites, dithered or undithered, it can also upscale manga/anime and gameboy camera images.
+
+Rebout is trained to give detail to character models, with faces and hands improved. Based on the snk game kof94 rebout, although best for snk style games, does work on a variety of sprites. Also included is a interpolated version that may provide a cleaner upscale for certain sprites.
 
 ## Upscaling - Specialized
 
@@ -72,14 +81,6 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 |[Skyrim Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4||Wood|75K|?|?|?|?|?|?|
 |[Skyrim Misc](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4||Skyrim Diffuse Textures|105K|?|128|?|?|Skyrim Diffuse Textures|?|
 |[Fallout 4 Weapons](https://1drv.ms/u/s!AiWox1lAWLoTg1bUeJouJNOFZ_Jj)|Bob|4||Fallout Weapon Diffuse Textures|120K|13|128|2973|532(OTF)|Fallout 4 HDDLC Weapon Diffuse Textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
-|[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90K|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
-|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90K|8|128|470|1,523|custom de-dithered xbrz|xbrz|
-|[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80K|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
-|[Fatality](https://de-next.owncube.com/index.php/s/gPjswdm6gCegQdz)|twittman|4||(dithered) spirites|265K|10|128|160|19.7K|?|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|
-|[Rebout](https://cloud.owncube.com/s/24ayg3cmpW3zNza)|LyonHrt|4||Character Sprites|325K|8|128|106|23,808|Custom prepared sprites from kof 94 rebout|Detoon|
-
-
-### Description
 
 The map model was trained on **maps, old documents, papers and various styles of typefaces/fonts**. Based on a dataset contributed by alsa64. [Sample](https://imgsli.com/MzMwNw)
 
@@ -91,11 +92,7 @@ The wood model was trained for Skyrim by Laeris.
 
 The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommend to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model, look in [Deorder's Skyrim Model Google Drive](https://drive.google.com/drive/folders/1m1sgHiSZkmI4NbiXeBEZasf94WPqEsNF) for an already interpolated version.
 
-Fatality is meant to be used for upscaling medium resolution Sprites, dithered or undithered, it can also upscale manga/anime and gameboy camera images.
-
 Fallout 4 weapons was trained using Fallout 4's official hd armor/weapon textures but could be used on other weapon and armor textures.
-
-Rebout is trained to give detail to character models, with faces and hands improved. Based on the snk game kof94 rebout, although best for snk style games, does work on a variety of sprites. Also included is a interpolated version that may provide a cleaner upscale for certain sprites.
 
 ## Normal Map Upscaling
 
@@ -103,8 +100,6 @@ Rebout is trained to give detail to character models, with faces and hands impro
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Normal Maps](https://mega.nz/#!Sq52DIQD!v01R93hb8Je0_8aaXLiZwKzOslDv7-FEri5_FW7H-Pw)|alsa64|4|GNU GPLv3|Normal Maps|36,000|27|128|?|?|Custom (Normal Maps)|[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|
 |[Normal Maps - Skyrim artifacted](https://drive.google.com/file/d/14eWzh-AG6BsXX3tSiPgfQKs_zPHDOwI7/view)|Deorder|4||Skyrim Normal Maps|145,000|?|128|?|?|Skyrim Normal Maps|?|
-
-### Description
 
 The first one is based on the second one it was trained, with a higher learning rate and insane n_workers and batch_size values. It is meant to replace the old Normal Map model from Deorder, but without adding BC1 compression to your normal maps.
 
@@ -115,8 +110,6 @@ The second one was trained on Skyrim's Normal Maps, including compression artifa
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Skyrim Alpha](https://drive.google.com/file/d/1trYs4AuC9s2JWAbryHdNyy5cgYV-V8cH/view)|Deorder|4||Alpha Channel|105,000|?|128|?|?|Alpha Channels from Skyrim|?|
-
-### Description
 
 Trained to upscale grayscale images, like specular or alpha etc.
 
@@ -138,8 +131,6 @@ Trained to upscale grayscale images, like specular or alpha etc.
 |[dither_4x_flickr2k_esrgan, dither_4x_flickr2k_psnr](https://drive.google.com/file/d/1CRauqU0NDM40c1mafvoJnj6IV30YhAou/view)|buildist|4||Ordered dithering|280,000|16|128|?|2640, ~8k|Flickr2K, OST dithered with GIMP|none|
 |[DeSharpen](https://mega.nz/#!qRZD3SLL!RqP7cISIcoW5YakPya9CXEWSEHWqUSKdWLQSdYKGa14)|loinne|1||Oversharpened Images|310,000|1|128|48|~3K|Custom (?)|Failed Attempts|
 |[AntiAliasing](https://de-next.owncube.com/index.php/s/mmYCcK4H3rQQR5Y)|twittman|1||Images with pixelated edges|200,000|1|128|440|656|Custom (?)|none|
-
-### Description
 
 Models to remove compression artifacts. 
 
@@ -167,7 +158,6 @@ AntiAliasing is for smoothing jagged edges in images and textures.
 |[8xESRGAN](https://mega.nz/#!6kwQiCCS!v2uN8R44vVrlzmSqffGaCnzgogkPhhl67myJbuG45SA)|[victorca25](https://github.com/victorca25)|8||Pretrained model||16|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
 |[16xESRGAN](https://mega.nz/#!btwEXAoI!nNxWI89OdQCEkcRoPEFwj6GoFN8uzZyZFaCn1wbhzKY)|[victorca25](https://github.com/victorca25)|16||Pretrained model||16|128||65k|Combination of DIV2K, Flickr2K and GOPRO|RRDB_ESRGAN_x4.pth|
 
-### Description
 These models were transformed from the original RRDB_ESRGAN_x4.pth model into the other scales, in order to be used as pretrained models for new models in those scales. 
 
 More information can be found [here](https://github.com/victorca25/BasicSR/wiki/Interpolation).
@@ -177,8 +167,6 @@ More information can be found [here](https://github.com/victorca25/BasicSR/wiki/
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[normal generator](https://drive.google.com/file/d/1uksv1uyyZjQcU4567OrfU0w2NECcG8dY/view)|LyonHrt|1||Difuse to Normal|215,000|1|128|45|4,536|Custom (?)|none|
-
-### Description
 
 The model was trained on pairs of diffuse textures and normal maps.
 
