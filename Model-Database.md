@@ -66,14 +66,15 @@ The Face Focus modes was designed for **slightly out of focus / blurred images o
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Map](https://drive.google.com/open?id=1xPzqzTG5L6y5I0U3W0oQjexwGF5zfG32)|LyonHrt|4||Map / Old Paper with text|120,000|8|192|361|2311|Custom(Scans)|none|
-|[Forest](https://drive.google.com/open?id=12fR-pWw6YL2ZbS6EDvrAeOVoQHWkWl5L)|LyonHrt|4||Wood / Leaves|160,000|8|192|590|2.2K|Custom(?)|none|
-|[Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|GNU GPLv3|Armor, Clothes and Weapons|80,000|26|128|2,600|800|Skyrim Mod textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
-|[Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4||Wood|75,000|?|?|?|?|?|?|
-|[Skyrim Diffuse](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4||Skyrim Difuse Textures|105,000|?|128|?|?|Skyrim Diffuse Textures|?|
-|[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90,000|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
-|[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80,000|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
-|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90,000|8|128|470|1,523|custom de-dithered xbrz|xbrz|
+|[Map](https://drive.google.com/open?id=1xPzqzTG5L6y5I0U3W0oQjexwGF5zfG32)|LyonHrt|4||Map / Old Paper with text|120K|8|192|361|2311|Custom(Scans)|none|
+|[Forest](https://drive.google.com/open?id=12fR-pWw6YL2ZbS6EDvrAeOVoQHWkWl5L)|LyonHrt|4||Wood / Leaves|160K|8|192|590|2.2K|Custom(?)|none|
+|[Skyrim Armory](https://mega.nz/#!bmBg2KaD!4BbOLPoY2dLbMywmrfPN4f0CvSU3D7aAFq_KbQPeJMo)|alsa64|4|GNU GPLv3|Armor, Clothes and Weapons|80K|26|128|2,600|800|Skyrim Mod textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
+|[Skyrim Wood](https://drive.google.com/file/d/1waC7a63nh5qkrLQe95sMcN4HRpaqhD9r/view)|Laeris|4||Wood|75K|?|?|?|?|?|?|
+|[Skyrim Misc](https://drive.google.com/file/d/1RjVWNUFtVyz4ykqu6Pm9wmO03pPEBGqg/view)|Deorder|4||Skyrim Diffuse Textures|105K|?|128|?|?|Skyrim Diffuse Textures|?|
+|[Fallout 4 Weapons](https://1drv.ms/u/s!AiWox1lAWLoTg1bUeJouJNOFZ_Jj)|Bob|4||Fallout Weapon Diffuse Textures|120K|13|128|2973|532(OTF)|Fallout 4 HDDLC Weapon Diffuse Textures|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|
+|[Xbrz](https://drive.google.com/open?id=1LFd4BqZ2N8p21JzjLX6hGdm7RpVIkH7s)|LyonHrt|4||Xbrz style pixel art upscaler|90K|8|128|368|1897|custom xbrz up-scaled|RRDB_PSNR_x4|
+|[Xbrz+DD](https://drive.google.com/open?id=1VDbjRii9zyyUhyqnQd5H8OP8d3AuwjTe)|LyonHrt|4||Xbrz style pixel art upscaler with de-dithering|90K|8|128|470|1,523|custom de-dithered xbrz|xbrz|
+|[ScaleNX](https://drive.google.com/open?id=1jE2le5Lsab-AcMUMm0Zr9L-OvFNhnRAG)|LyonHrt|4||Scalenx style pixel art upscaler|80K|8|128|599|1,070|custom scalenx up-scaled from retroarch shader|RRDB_PSNR_x4|
 |[Fatality](https://de-next.owncube.com/index.php/s/gPjswdm6gCegQdz)|twittman|4||(dithered) spirites|265K|10|128|160|19.7K|?|[Face](https://de-next.owncube.com/index.php/s/YbAqNMMTtxrajF6)|
 |[Rebout](https://cloud.owncube.com/s/24ayg3cmpW3zNza)|LyonHrt|4||Character Sprites|325K|8|128|106|23,808|Custom prepared sprites from kof 94 rebout|Detoon|
 
@@ -91,6 +92,8 @@ The wood model was trained for Skyrim by Laeris.
 The Skyrim Diffuse models is supposed to be used with Skyrim's diffuse textures. It is a bit too sharp so I recommend to interpolating with the RDDB_ESRGAN_x4 model or the mangaAttempt109 model, look in [Deorder's Skyrim Model Google Drive](https://drive.google.com/drive/folders/1m1sgHiSZkmI4NbiXeBEZasf94WPqEsNF) for an already interpolated version.
 
 Fatality is meant to be used for upscaling medium resolution Sprites, dithered or undithered, it can also upscale manga/anime and gameboy camera images.
+
+Fallout 4 weapons was trained using Fallout 4's official hd armor/weapon textures but could be used on other weapon and armor textures.
 
 Rebout is trained to give detail to character models, with faces and hands improved. Based on the snk game kof94 rebout, although best for snk style games, does work on a variety of sprites. Also included is a interpolated version that may provide a cleaner upscale for certain sprites.
 
