@@ -4,15 +4,15 @@
 
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
-|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4||Manga|?|4|?|?|0.1K|Manga109|RRDB_PSNR_x4|
-|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4||Manga|125K|8|128|?|3.393K|Falcon Fanart|RRDB_PSNR_x4|
+|[Manga109Attempt](http://www.mediafire.com/file/w3jujtm752hvdj1/Manga109Attempt.pth.zip/file)|kingdomakrillic|4||Anime / Manga|?|4|?|?|0.1K|Manga109|RRDB_PSNR_x4|
+|[Falcon Fanart](https://drive.google.com/open?id=1bqyG9llxkJ6i6MJTaNUiSgSXtrlPi0d7)|LyonHrt|4||Anime / Manga|125K|8|128|?|3.393K|Falcon Fanart|RRDB_PSNR_x4|
 |[Comic Book](https://drive.google.com/open?id=1qjpxp8z4FGLZxieUDEVKd6FDum-8vpvJ)|LyonHrt|4||Comic / Drawings|115K|8|128|592|1.548K|Custom (Spider-Man)|none|
 |[ad_test_tf](https://www41.zippyshare.com/v/PVqPgXNB/file.html)|PRAGMA|4||Cartoon / Netflix|5K|16|128|?|30K|Custom (American Dad)|PSNRx4|
 |[De-Toon](https://drive.google.com/open?id=1uJvdx3g3GEY0VxMnHb0ItBvoc6pmGvuH)|LyonHrt|4||Toon Shading / Sprite|225K|8|128|525|7.117K|Custom Cartoon-style photos|RRDB_PSNR_x4|
-|[Unholy02](https://1drv.ms/u/s!Aip-EMByJHY20lUFCoOjzd5qxjUm)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
-|[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime|?|?|?|?|?|CG-Painted Anime|Several, see notes|
-|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime|30K|2|128|?|0.173K|CG-Painted Anime|Manga109v2|
-|[Lady0101](https://1drv.ms/u/s!Aip-EMByJHY20xsc9EvnxVZ50Ja7)|DinJerr|4||Anime|208K|?|?|?|~7K|CG-Painted Anime|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|
+|[Unholy02](https://1drv.ms/u/s!Aip-EMByJHY20lUFCoOjzd5qxjUm)|DinJerr|4||Anime / Manga|?|?|?|?|?|CG-Painted Anime|Several, see notes|
+|[Unholy03](https://1drv.ms/u/s!Aip-EMByJHY20wu_BcSsqOLKtthb)|DinJerr|4||Anime / Manga|?|?|?|?|?|CG-Painted Anime|Several, see notes|
+|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|DinJerr|4||Anime / Manga|30K|2|128|?|0.173K|CG-Painted Anime|Manga109v2|
+|[Lady0101](https://1drv.ms/u/s!Aip-EMByJHY20xsc9EvnxVZ50Ja7)|DinJerr|4||Anime / Manga|208K|?|?|?|~7K|CG-Painted Anime|[WaifuGAN v3](https://1drv.ms/u/s!Aip-EMByJHY20wpGoLuSRzjdqh0T)|
 |[DigitalFrames](https://mega.nz/#!dg4UzaCJ!dFQ0RdoeCWOypoaf2MGwCru1afArBB0yuYFDFRCfJ74)|Klexos|4||Digital Cartoon|1.06M|15|128|96.275|0.25K - 2.5K|Digital Cartoon Images|RRDB_PSNR_x4|
 
 Manga109Attempt is slightly blurry, but performs well as a general upscaler.
