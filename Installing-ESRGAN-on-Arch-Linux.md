@@ -10,13 +10,13 @@ git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si && cd .. &&
 
 1. We will install the requirements:
 
-    * If you have and use a NVIDIA GPU enter the following into the terminal:
+    * If you have and use a **NVIDIA GPU** enter the following into the terminal:
 
     ```bash
     yay -S cuda cudnn python-pytorch-cuda python-torchvision opencv
     ```
 
-    * If you don't have a NVIDIA GPU enter the following into the terminal:
+    * If you **don't have a NVIDIA GPU (AMD or Intel)** enter the following into the terminal:
 
     ```bash
     yay -S python-pytorch python-torchvision opencv
