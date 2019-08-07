@@ -13,13 +13,13 @@ git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si && cd .. &&
     * If you have and use a **NVIDIA GPU** enter the following into the terminal:
 
     ```bash
-    yay -S cuda cudnn python-pip python-pytorch-cuda python-torchvision opencv opencv-samples
+    yay -S cuda cudnn python-pip python-pytorch-cuda python-torchvision opencv opencv-samples hdf5 vtk
     ```
 
     * If you **don't have a NVIDIA GPU (AMD or Intel)** enter the following into the terminal:
 
     ```bash
-    yay -S python-pip python-pytorch python-torchvision opencv opencv-samples
+    yay -S python-pip python-pytorch python-torchvision opencv opencv-samples hdf5 vtk
     ```
 
 2. Now we clone ESRGAN (old architecture)
