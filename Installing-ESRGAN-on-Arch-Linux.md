@@ -1,6 +1,10 @@
-For this you will need to have `yay` and `base-devel` installed. If you don't have it, there are a lot of tutorials out there. If people ask, I may just add the 3 commands you need to enter to install it.
-You also need Arch Linux or another Linux Distribution that is based on it.
+For this guide you will need either Arch Linux or another Linux Distribution that is based on it.
 
+0. If you don't have them installed already, you will need base-devel, git and yay to follow the steps of this guide:
+```
+sudo pacman -S base-devel git
+git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si && cd .. && rm -rf yay
+```
 1. We will install the requirements:
 
     * If you have and use a NVIDIA GPU:
