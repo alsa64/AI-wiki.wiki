@@ -19,7 +19,7 @@ git clone https://aur.archlinux.org/yay.git && cd yay && makepkg -si && cd .. &&
     * If you **don't have a NVIDIA GPU (AMD or Intel)** enter the following into the terminal:
 
     ```bash
-    yay -S python-pip python-pytorch python-torchvision opencv opencv-samples hdf5 vtk
+    yay -S python-pip python-pytorch python-torchvision opencv opencv-samples hdf5 vtk lmdb python-lmdb tensorboard python-tensorboardx
     ```
 
 2. Cloning ESRGAN and or BasicSR (If you don't want one or the other, just leave it out)
