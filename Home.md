@@ -1,15 +1,13 @@
 # Outdated
 The wiki is now [located here](https://upscale.wiki/wiki/Main_Page)
 
-
-
-
-
-
-
-
-
-
+/*
+ *
+ *
+ * 
+ *
+ *
+ */ 
 
 Welcome on our AI-wiki.
 
