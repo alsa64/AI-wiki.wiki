@@ -181,6 +181,8 @@ The model was trained on pairs of diffuse textures and normal maps.
 |Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
 |----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
 |[Pixie](https://mega.nz/#!nkhSiSSJ!TS2H2Sg9khLFKayyjz6xix-Id7x-8kbkSczlwu9e6zM)|victorca25|4||Pixel art (and some cartoon) Upscaling|80K|8|192|||Drawings downscaled and degraded on the fly|PPON|
+|[xBRZ+](https://mega.nz/#!2swygARK!nSZgsN4HR267B8kQzRXNIS42xMWrPtggAM6XcJFhD7I)|victorca25|4||Pixel art Upscaling|60K|8|128|||xBRZ images (phase 1 and 2) and drawings downscaled and degraded on the fly (phase 3) |Pixie PPON|
+
 
 ## License:
 
