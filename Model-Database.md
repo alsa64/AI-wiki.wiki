@@ -1,4 +1,6 @@
-# ESRGAN Models
+# Outdated ESRGAN Models
+
+The wiki has been moved, here is the new [Model Database](https://upscale.wiki/wiki/Model_Database). 
 
 ## Upscaling - Drawings
 
