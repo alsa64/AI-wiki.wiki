@@ -1,3 +1,16 @@
+# Outdated
+The wiki is now [located here](https://upscale.wiki/wiki/Main_Page)
+
+
+
+
+
+
+
+
+
+
+
 Welcome on our AI-wiki.
 
 If you have any questions, we have a [discord server](https://discord.gg/SxvYsgE) where you can ask them.
