@@ -1,7 +1,7 @@
 [The wiki has been moved here](https://upscale.wiki/wiki/Main_Page).
 [The up-to-date installation guide is now here.](https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows)
 
-#Outdated below
+# Outdated below
 
 This guide will help you to install ESRGAN on Windows, by showing you step by step with images how to do it.
 
