@@ -174,6 +174,12 @@ The model was trained on pairs of diffuse textures and normal maps.
 
 [Cartoon Painted Models](https://esrgan.blogspot.com/2019/01)
 
+# PPON Models
+
+|Name|Author|Scale|License|Purpose|Iterations|Batch Size|HR Size|Epoch|Dataset Size|Dataset|Pretrained Model|
+|----|------|-----|-------|-------|----------|----------|-------|-----|------------|-------|----------------|
+|[Pixie](https://mega.nz/#!b4BlyIrT!KhaFrayYQj-tMDbcJJ-GAdCaJfIaNRrrDljPhWJyJ5Q)|victorca25|4||Pixel art (and some cartoon) Upscaling|80K|8|192|||Drawings downscaled and degraded on the fly|PPON|
+
 ## License:
 
 - [GNU GLPv3](https://github.com/alsa64/AI-wiki/blob/master/LICENSE):
